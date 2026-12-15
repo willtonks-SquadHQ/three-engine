@@ -1,0 +1,18 @@
+{
+ "id": "concrete-cat",
+ "name": "Concrete cat statue",
+ "about": "A cast-concrete cat garden statue.",
+ "tags": [
+  "concrete",
+  "garden",
+  "decorative",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Concrete Cat Statue",
+  "author": "Rico Cilliers, Riley Queen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/concrete_cat_statue"
+ }
+}

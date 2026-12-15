@@ -1,0 +1,18 @@
+{
+ "id": "arm-chair",
+ "name": "Modern armchair",
+ "about": "An upholstered modern armchair on slim timber legs.",
+ "tags": [
+  "fabric",
+  "furniture",
+  "seating",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Modern Arm Chair 01",
+  "author": "Vibrant Nordic",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/modern_arm_chair_01"
+ }
+}

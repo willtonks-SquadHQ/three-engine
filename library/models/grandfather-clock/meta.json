@@ -1,0 +1,18 @@
+{
+ "id": "grandfather-clock",
+ "name": "Grandfather clock",
+ "about": "A tall timber longcase clock with a pendulum (rigged).",
+ "tags": [
+  "timber",
+  "clock",
+  "decorative",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Vintage Grandfather Clock 01",
+  "author": "Yann Kervran, James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/vintage_grandfather_clock_01"
+ }
+}

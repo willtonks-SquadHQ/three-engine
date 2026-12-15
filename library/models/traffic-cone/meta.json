@@ -1,0 +1,18 @@
+{
+ "id": "traffic-cone",
+ "name": "Traffic cones",
+ "about": "Two orange traffic cones with reflective bands on a concrete slab: works in a site scene.",
+ "tags": [
+  "site",
+  "safety",
+  "plastic",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Traffic Cone",
+  "author": "hinndia, Rob Tuytel",
+  "licence": "CC BY 4.0 and CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/TrafficCone"
+ }
+}

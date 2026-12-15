@@ -1,0 +1,19 @@
+{
+ "id": "glass-vase-flowers",
+ "name": "Glass vase with flowers",
+ "about": "A clear glass vase holding flowers: refraction and thickness in glass.",
+ "tags": [
+  "glass",
+  "transmission",
+  "plant",
+  "decorative",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Glass Vase with Flowers",
+  "author": "Eric Chadwick, Rico Cilliers",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassVaseFlowers"
+ }
+}

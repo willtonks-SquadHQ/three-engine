@@ -1,0 +1,18 @@
+{
+ "id": "utility-box",
+ "name": "Utility box",
+ "about": "A metal street utility cabinet of the kind found on footpaths and building fronts.",
+ "tags": [
+  "steel",
+  "services",
+  "street",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Utility Box 02",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/utility_box_02"
+ }
+}

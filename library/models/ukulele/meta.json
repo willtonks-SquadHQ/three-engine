@@ -1,0 +1,18 @@
+{
+ "id": "ukulele",
+ "name": "Ukulele",
+ "about": "A timber ukulele with strings and tuning pegs.",
+ "tags": [
+  "timber",
+  "instrument",
+  "music",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Ukulele 01",
+  "author": "Joseph Burgan",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Ukulele_01"
+ }
+}

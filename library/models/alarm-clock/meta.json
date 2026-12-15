@@ -1,0 +1,18 @@
+{
+ "id": "alarm-clock",
+ "name": "Alarm clock",
+ "about": "A twin-bell mechanical alarm clock in painted metal.",
+ "tags": [
+  "metal",
+  "clock",
+  "decorative",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Alarm Clock 01",
+  "author": "Yann Kervran, James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/alarm_clock_01"
+ }
+}

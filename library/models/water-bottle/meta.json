@@ -1,0 +1,17 @@
+{
+ "id": "water-bottle",
+ "name": "Drink bottle",
+ "about": "A drink bottle with a printed label, cap and holder.",
+ "tags": [
+  "metal",
+  "bottle",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Water Bottle",
+  "author": "Microsoft",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/WaterBottle"
+ }
+}

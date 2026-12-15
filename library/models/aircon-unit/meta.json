@@ -1,0 +1,19 @@
+{
+ "id": "aircon-unit",
+ "name": "Air-con outdoor unit",
+ "about": "A split-system air conditioner's outdoor unit with its fan grille and pipework.",
+ "tags": [
+  "hvac",
+  "building",
+  "services",
+  "site",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Exterior Aircon Unit",
+  "author": "Monsta3D",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/exterior_aircon_unit"
+ }
+}

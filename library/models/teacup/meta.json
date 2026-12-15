@@ -1,0 +1,18 @@
+{
+ "id": "teacup",
+ "name": "Teacup",
+ "about": "A thin porcelain teacup that lets light through (diffuse transmission).",
+ "tags": [
+  "ceramic",
+  "transmission",
+  "hospitality",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Diffuse Transmission Teacup",
+  "author": "Polyhaven.com, and Eric Chadwick",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DiffuseTransmissionTeacup"
+ }
+}

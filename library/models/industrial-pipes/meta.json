@@ -1,0 +1,19 @@
+{
+ "id": "industrial-pipes",
+ "name": "Industrial pipes",
+ "about": "A modular run of steel pipes with bends, flanges and brackets.",
+ "tags": [
+  "steel",
+  "pipes",
+  "services",
+  "industrial",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Modular Industrial Pipes 01",
+  "author": "Jorge Camacho",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/modular_industrial_pipes_01"
+ }
+}

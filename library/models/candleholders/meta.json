@@ -1,0 +1,18 @@
+{
+ "id": "candleholders",
+ "name": "Brass candleholders",
+ "about": "A set of turned brass candleholders in different heights, with a worn polish.",
+ "tags": [
+  "brass",
+  "lighting",
+  "decorative",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Brass Candleholders",
+  "author": "Tina",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/brass_candleholders"
+ }
+}

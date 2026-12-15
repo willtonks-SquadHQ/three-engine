@@ -1,0 +1,19 @@
+{
+ "id": "plastic-chair",
+ "name": "Plastic chair",
+ "about": "The classic white monobloc plastic chair.",
+ "tags": [
+  "plastic",
+  "furniture",
+  "seating",
+  "outdoor",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Plastic Monobloc Chair 01",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/plastic_monobloc_chair_01"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "wet-floor-sign",
+ "name": "Wet floor sign",
+ "about": "A yellow A-frame wet floor caution sign.",
+ "tags": [
+  "safety",
+  "sign",
+  "plastic",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Wet Floor Sign 01",
+  "author": "Fran Calvente",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/WetFloorSign_01"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "leafy-plant",
+ "name": "Leafy plant",
+ "about": "A potted plant whose leaves let light through (diffuse transmission), so they glow when backlit.",
+ "tags": [
+  "plant",
+  "transmission",
+  "interior",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Diffuse Transmission Plant",
+  "author": "Eric Chadwick, Rico Cilliers",
+  "licence": "CC BY 4.0 and CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DiffuseTransmissionPlant"
+ }
+}

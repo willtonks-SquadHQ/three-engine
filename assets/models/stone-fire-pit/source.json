@@ -1,0 +1,8 @@
+{
+ "title": "Stone Fire Pit",
+ "author": "Sebastian Platen",
+ "licence": "CC0 1.0",
+ "url": "https://polyhaven.com/a/stone_fire_pit",
+ "via": "Poly Haven public API (api.polyhaven.com/files/stone_fire_pit), 1k glTF joined into one .glb with tools/gltf_to_glb.py; nothing else changed",
+ "fetched": "2026-12-15"
+}

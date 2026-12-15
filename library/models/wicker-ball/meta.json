@@ -1,0 +1,18 @@
+{
+ "id": "wicker-ball",
+ "name": "Clear-coated wicker",
+ "about": "A woven wicker ball under a clear coat layer: clearcoat with a cut-out (alpha) weave.",
+ "tags": [
+  "clearcoat",
+  "wicker",
+  "material",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Clearcoat Wicker",
+  "author": "Eric Chadwick",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ClearcoatWicker"
+ }
+}

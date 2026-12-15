@@ -1,0 +1,18 @@
+{
+ "id": "wine-bottles",
+ "name": "Wine bottles",
+ "about": "A cluster of glass wine bottles with labels and corks: good for testing glass and transmission.",
+ "tags": [
+  "glass",
+  "bottle",
+  "hospitality",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Wine Bottles 01",
+  "author": "Rico Cilliers, Jurita Burger",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wine_bottles_01"
+ }
+}

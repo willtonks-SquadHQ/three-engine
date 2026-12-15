@@ -1,0 +1,19 @@
+{
+ "id": "treasure-chest",
+ "name": "Treasure chest",
+ "about": "A timber chest bound in iron with a lock: fun for reveals and openings.",
+ "tags": [
+  "timber",
+  "iron",
+  "container",
+  "fun",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Treasure Chest",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/treasure_chest"
+ }
+}

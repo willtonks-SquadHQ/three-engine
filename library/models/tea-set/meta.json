@@ -1,0 +1,18 @@
+{
+ "id": "tea-set",
+ "name": "Tea set",
+ "about": "A ceramic teapot with cups and saucers on a tray, glazed and slightly glossy.",
+ "tags": [
+  "ceramic",
+  "kitchen",
+  "hospitality",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Tea Set 01",
+  "author": "James Ray Cock, Rico Cilliers, Jurita Burger",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/tea_set_01"
+ }
+}

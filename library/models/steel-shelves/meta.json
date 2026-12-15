@@ -1,0 +1,19 @@
+{
+ "id": "steel-shelves",
+ "name": "Steel frame shelves",
+ "about": "Free-standing steel shelving with timber boards, as in a shed, garage or store room.",
+ "tags": [
+  "steel",
+  "shelving",
+  "storage",
+  "shed",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Steel Frame Shelves 01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/steel_frame_shelves_01"
+ }
+}

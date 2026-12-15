@@ -1,0 +1,19 @@
+{
+ "id": "stone-fire-pit",
+ "name": "Stone fire pit",
+ "about": "A ring of stacked stones around a burnt-out fire, for backyards, decks and campsites.",
+ "tags": [
+  "stone",
+  "outdoor",
+  "fire",
+  "landscape",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Stone Fire Pit",
+  "author": "Sebastian Platen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/stone_fire_pit"
+ }
+}

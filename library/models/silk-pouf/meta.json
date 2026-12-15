@@ -1,0 +1,18 @@
+{
+ "id": "silk-pouf",
+ "name": "Silk pouf",
+ "about": "A round silk pouf whose fabric uses the specular extension for a silk sheen.",
+ "tags": [
+  "specular",
+  "fabric",
+  "furniture",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Specular Silk Pouf",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SpecularSilkPouf"
+ }
+}

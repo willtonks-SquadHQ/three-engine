@@ -1,0 +1,18 @@
+{
+ "id": "carbon-fibre",
+ "name": "Carbon fibre",
+ "about": "A carbon fibre panel showing the woven pattern under clear coat and anisotropy.",
+ "tags": [
+  "anisotropy",
+  "clearcoat",
+  "material",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Carbon Fibre Ball",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarbonFibre"
+ }
+}

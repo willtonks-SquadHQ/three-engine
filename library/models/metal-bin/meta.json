@@ -1,0 +1,18 @@
+{
+ "id": "metal-bin",
+ "name": "Metal bin",
+ "about": "A galvanised steel rubbish bin with its lid and handles.",
+ "tags": [
+  "steel",
+  "bin",
+  "street",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Metal Trash Can",
+  "author": "GurJas Studios",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/metal_trash_can"
+ }
+}

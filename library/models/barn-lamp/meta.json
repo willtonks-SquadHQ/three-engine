@@ -1,0 +1,18 @@
+{
+ "id": "barn-lamp",
+ "name": "Copper wall lamp",
+ "about": "A copper wall lamp on a bracket whose brushed metal uses the anisotropy extension (stretched highlights).",
+ "tags": [
+  "anisotropy",
+  "metal",
+  "lighting",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Anisotropy Barn Lamp",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnisotropyBarnLamp"
+ }
+}

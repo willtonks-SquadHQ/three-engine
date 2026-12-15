@@ -1,0 +1,18 @@
+{
+ "id": "rubber-duck",
+ "name": "Rubber duck",
+ "about": "A yellow rubber bath duck: a small, friendly test of a glossy plastic.",
+ "tags": [
+  "plastic",
+  "toy",
+  "fun",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Rubber Duck Toy",
+  "author": "Plat251",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rubber_duck_toy"
+ }
+}

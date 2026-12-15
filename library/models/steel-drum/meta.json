@@ -1,0 +1,19 @@
+{
+ "id": "steel-drum",
+ "name": "Steel drum",
+ "about": "A dented, painted 200 L steel drum with its bung caps, the kind found on any work site.",
+ "tags": [
+  "steel",
+  "barrel",
+  "industrial",
+  "site",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Barrel_01",
+  "author": "Jorge Camacho",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Barrel_01"
+ }
+}

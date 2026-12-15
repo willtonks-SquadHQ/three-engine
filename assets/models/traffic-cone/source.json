@@ -1,0 +1,8 @@
+{
+ "title": "Traffic Cone",
+ "author": "hinndia, Rob Tuytel",
+ "licence": "CC BY 4.0 and CC0 1.0",
+ "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/TrafficCone",
+ "via": "raw .glb from the repo's Models/TrafficCone/glTF-Binary folder, not changed. Credits from its metadata.json: Original model and textures: hinndia (CC-BY-4.0, 2024); Asphalt 02 textures: Rob Tuytel (CC0-1.0, 2020)",
+ "fetched": "2026-12-15"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "broken-window",
+ "name": "Broken window",
+ "about": "A timber window frame with cracked glass panes: transmission and volume.",
+ "tags": [
+  "glass",
+  "transmission",
+  "building",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Glass Broken Window",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassBrokenWindow"
+ }
+}

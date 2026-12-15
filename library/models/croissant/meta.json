@@ -1,0 +1,18 @@
+{
+ "id": "croissant",
+ "name": "Croissant",
+ "about": "A golden baked croissant, scanned from a real one.",
+ "tags": [
+  "food",
+  "bakery",
+  "scan",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Croissant",
+  "author": "Greg Zaal, Dario Barresi",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/croissant"
+ }
+}

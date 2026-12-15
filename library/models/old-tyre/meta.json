@@ -1,0 +1,18 @@
+{
+ "id": "old-tyre",
+ "name": "Old tyre",
+ "about": "A worn rubber tyre lying flat, with tread and sidewall detail.",
+ "tags": [
+  "rubber",
+  "tyre",
+  "industrial",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Old Tyre",
+  "author": "MP",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/old_tyre"
+ }
+}

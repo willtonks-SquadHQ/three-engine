@@ -1,0 +1,18 @@
+{
+ "id": "boombox",
+ "name": "Boombox",
+ "about": "A retro portable stereo with speakers, cassette deck and handle.",
+ "tags": [
+  "electronics",
+  "retro",
+  "music",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Boombox",
+  "author": "Thomas Paul Mouilleron",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/boombox"
+ }
+}

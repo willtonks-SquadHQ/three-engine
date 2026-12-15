@@ -1,0 +1,18 @@
+{
+ "id": "olive-dish",
+ "name": "Iridescent dish with olives",
+ "about": "A shimmering iridescent glass dish holding olives.",
+ "tags": [
+  "iridescence",
+  "glass",
+  "food",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Iridescent Dish with Olives",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescentDishWithOlives"
+ }
+}

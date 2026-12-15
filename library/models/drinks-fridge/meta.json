@@ -1,0 +1,18 @@
+{
+ "id": "drinks-fridge",
+ "name": "Drinks fridge",
+ "about": "A glass-door commercial drinks fridge with lit shelves: transmission and emissive glass.",
+ "tags": [
+  "transmission",
+  "hospitality",
+  "appliance",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Commercial Refrigerator",
+  "author": "Eric Chadwick, Sean Thomas",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CommercialRefrigerator"
+ }
+}

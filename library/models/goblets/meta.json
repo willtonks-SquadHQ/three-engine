@@ -1,0 +1,18 @@
+{
+ "id": "goblets",
+ "name": "Brass goblets",
+ "about": "Hammered brass goblets in a group: warm metal with dents and tarnish.",
+ "tags": [
+  "brass",
+  "hospitality",
+  "drinkware",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Brass Goblets",
+  "author": "Tina",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/brass_goblets"
+ }
+}

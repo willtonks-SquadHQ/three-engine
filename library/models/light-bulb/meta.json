@@ -1,0 +1,18 @@
+{
+ "id": "light-bulb",
+ "name": "Light bulb",
+ "about": "A clear glass incandescent bulb showing its filament and screw base.",
+ "tags": [
+  "glass",
+  "lighting",
+  "electrical",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Lightbulb 01",
+  "author": "Josh Dean",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/lightbulb_01"
+ }
+}

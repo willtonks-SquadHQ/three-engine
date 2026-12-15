@@ -1,0 +1,18 @@
+{
+ "id": "apple",
+ "name": "Apple",
+ "about": "A single red apple with its stalk, scanned from a real one.",
+ "tags": [
+  "food",
+  "scan",
+  "nature",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Food Apple 01",
+  "author": "Oliver Harries",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/food_apple_01"
+ }
+}

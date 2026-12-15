@@ -1,0 +1,18 @@
+{
+ "id": "power-drill",
+ "name": "Cordless drill",
+ "about": "A cordless power drill with its battery and chuck: a tradie's everyday tool.",
+ "tags": [
+  "tool",
+  "site",
+  "trade",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Drill 01",
+  "author": "Fernando Quinn",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Drill_01"
+ }
+}

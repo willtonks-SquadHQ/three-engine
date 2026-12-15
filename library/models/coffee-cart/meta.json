@@ -1,0 +1,18 @@
+{
+ "id": "coffee-cart",
+ "name": "Coffee cart",
+ "about": "A small mobile coffee cart with a machine, cups and counter.",
+ "tags": [
+  "hospitality",
+  "cart",
+  "coffee",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Coffee Cart 01",
+  "author": "Joe Seabuhr",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/CoffeeCart_01"
+ }
+}

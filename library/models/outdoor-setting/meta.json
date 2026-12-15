@@ -1,0 +1,19 @@
+{
+ "id": "outdoor-setting",
+ "name": "Outdoor table and chairs",
+ "about": "A slatted outdoor table with matching chairs, for decks, courtyards and alfresco areas.",
+ "tags": [
+  "timber",
+  "furniture",
+  "outdoor",
+  "deck",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Outdoor Table Chair Set 01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/outdoor_table_chair_set_01"
+ }
+}

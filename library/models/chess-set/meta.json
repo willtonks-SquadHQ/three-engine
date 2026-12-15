@@ -1,0 +1,18 @@
+{
+ "id": "chess-set",
+ "name": "Chess set",
+ "about": "A full wooden chess set on its board: polished pieces and a checked inlay.",
+ "tags": [
+  "timber",
+  "game",
+  "decorative",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Chess Set",
+  "author": "Riley Queen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/chess_set"
+ }
+}

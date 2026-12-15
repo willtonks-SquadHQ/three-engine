@@ -1,0 +1,19 @@
+{
+ "id": "mossy-rocks",
+ "name": "Mossy rocks",
+ "about": "A set of moss-covered rocks for landscapes and gardens.",
+ "tags": [
+  "stone",
+  "nature",
+  "landscape",
+  "scan",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Rock Moss Set 02",
+  "author": "Kless Gyzen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rock_moss_set_02"
+ }
+}

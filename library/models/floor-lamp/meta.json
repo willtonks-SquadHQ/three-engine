@@ -1,0 +1,18 @@
+{
+ "id": "floor-lamp",
+ "name": "Flower lamp",
+ "about": "A curved brass lamp with a flower-shaped shade that carries its own light (the glTF punctual lights extension).",
+ "tags": [
+  "lighting",
+  "lights-punctual",
+  "interior",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Lamp with Punctual Lights",
+  "author": "DGG",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/LightsPunctualLamp"
+ }
+}

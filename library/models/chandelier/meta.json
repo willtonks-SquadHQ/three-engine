@@ -1,0 +1,18 @@
+{
+ "id": "chandelier",
+ "name": "Chandelier",
+ "about": "A brass chandelier with arms and glass drops; shows off metal and glass under a studio light.",
+ "tags": [
+  "brass",
+  "glass",
+  "lighting",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Chandelier 03",
+  "author": "Kirill Sannikov",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Chandelier_03"
+ }
+}

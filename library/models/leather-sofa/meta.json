@@ -1,0 +1,19 @@
+{
+ "id": "leather-sofa",
+ "name": "Timber and leather sofa",
+ "about": "A timber-framed sofa with leather cushions using the sheen extension.",
+ "tags": [
+  "sheen",
+  "leather",
+  "timber",
+  "furniture",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Sheen Wood Leather Sofa",
+  "author": "Eric Chadwick, Fran Calvente",
+  "licence": "CC BY 4.0 and CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenWoodLeatherSofa"
+ }
+}

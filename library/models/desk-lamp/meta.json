@@ -1,0 +1,18 @@
+{
+ "id": "desk-lamp",
+ "name": "Desk lamp",
+ "about": "An adjustable arm desk lamp with springs and a metal shade.",
+ "tags": [
+  "lighting",
+  "metal",
+  "office",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Desk Lamp Arm 01",
+  "author": "Yann Kervran, Kuutti Siitonen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/desk_lamp_arm_01"
+ }
+}

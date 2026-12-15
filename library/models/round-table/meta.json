@@ -1,0 +1,18 @@
+{
+ "id": "round-table",
+ "name": "Round timber table",
+ "about": "A round wooden dining table on a turned pedestal base.",
+ "tags": [
+  "timber",
+  "furniture",
+  "table",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Round Wooden Table 01",
+  "author": "Ulan Cabanilla",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/round_wooden_table_01"
+ }
+}

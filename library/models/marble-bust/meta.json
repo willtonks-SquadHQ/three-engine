@@ -1,0 +1,19 @@
+{
+ "id": "marble-bust",
+ "name": "Marble bust",
+ "about": "A classical marble bust on a plinth: a good test for subsurface-looking stone.",
+ "tags": [
+  "stone",
+  "marble",
+  "decorative",
+  "scan",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Marble Bust 01",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/marble_bust_01"
+ }
+}

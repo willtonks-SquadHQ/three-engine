@@ -1,0 +1,18 @@
+{
+ "id": "cardboard-box",
+ "name": "Cardboard box",
+ "about": "A taped corrugated cardboard box, a little scuffed: deliveries, moving, packaging.",
+ "tags": [
+  "cardboard",
+  "box",
+  "packaging",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Cardboard Box 01",
+  "author": "Rahul Chaudhary",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/cardboard_box_01"
+ }
+}

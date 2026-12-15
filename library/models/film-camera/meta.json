@@ -1,0 +1,18 @@
+{
+ "id": "film-camera",
+ "name": "Film camera",
+ "about": "A vintage film camera with its lens and leather trim.",
+ "tags": [
+  "electronics",
+  "retro",
+  "photography",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Camera 01",
+  "author": "Rajil Jose Macatangay",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Camera_01"
+ }
+}

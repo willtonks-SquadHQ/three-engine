@@ -1,0 +1,17 @@
+{
+ "id": "avocado",
+ "name": "Avocado",
+ "about": "Half an avocado with its stone: a small, classic glTF test model.",
+ "tags": [
+  "food",
+  "fruit",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Avocado",
+  "author": "Microsoft",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado"
+ }
+}

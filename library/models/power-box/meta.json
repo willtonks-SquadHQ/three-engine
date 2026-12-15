@@ -1,0 +1,18 @@
+{
+ "id": "power-box",
+ "name": "Electrical power box",
+ "about": "A wall-mounted electrical box with a hinged door, for switchboards and site services.",
+ "tags": [
+  "electrical",
+  "building",
+  "services",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Power Box 01",
+  "author": "Rico Cilliers, Yann Kervran",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/power_box_01"
+ }
+}

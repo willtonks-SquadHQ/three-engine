@@ -1,0 +1,17 @@
+{
+ "id": "old-tv",
+ "name": "Old television",
+ "about": "A boxy CRT television set with dials, from the 1970s or 80s.",
+ "tags": [
+  "electronics",
+  "retro",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Television 01",
+  "author": "Gabriel Radić",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Television_01"
+ }
+}

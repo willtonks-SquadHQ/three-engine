@@ -1,0 +1,19 @@
+{
+ "id": "rocking-chair",
+ "name": "Rocking chair",
+ "about": "A traditional timber rocking chair, verandah style.",
+ "tags": [
+  "timber",
+  "furniture",
+  "seating",
+  "outdoor",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Rockingchair 01",
+  "author": "Jorge Camacho",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Rockingchair_01"
+ }
+}

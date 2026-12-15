@@ -1,0 +1,19 @@
+{
+ "id": "barramundi",
+ "name": "Barramundi",
+ "about": "A scanned barramundi fish with scales and fins.",
+ "tags": [
+  "fish",
+  "food",
+  "nature",
+  "scan",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Barramundi Fish",
+  "author": "Microsoft",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish"
+ }
+}

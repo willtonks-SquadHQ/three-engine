@@ -1,0 +1,18 @@
+{
+ "id": "fire-hydrant",
+ "name": "Fire hydrants",
+ "about": "Two red street fire hydrants (pillar style).",
+ "tags": [
+  "services",
+  "street",
+  "fire",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Fire Hydrant",
+  "author": "Gonçalo Felício",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/fire_hydrant"
+ }
+}

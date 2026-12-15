@@ -1,0 +1,18 @@
+{
+ "id": "trowel",
+ "name": "Trowel",
+ "about": "A brick or garden trowel with a timber handle.",
+ "tags": [
+  "tool",
+  "trade",
+  "masonry",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Trowel 01",
+  "author": "Satyaki Mandal",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/trowel_01"
+ }
+}

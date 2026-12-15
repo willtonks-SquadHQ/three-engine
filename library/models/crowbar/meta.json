@@ -1,0 +1,18 @@
+{
+ "id": "crowbar",
+ "name": "Crowbar",
+ "about": "A steel crowbar (wrecking bar) for demolition and lifting.",
+ "tags": [
+  "tool",
+  "trade",
+  "demolition",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Crowbar 01",
+  "author": "Alexander Otterbeck",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/crowbar_01"
+ }
+}

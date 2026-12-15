@@ -1,0 +1,18 @@
+{
+ "id": "flood-lights",
+ "name": "Flood lights",
+ "about": "A set of site flood lights on tripod stands, in several sizes.",
+ "tags": [
+  "site",
+  "lighting",
+  "equipment",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Flood Lights",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/flood_lights"
+ }
+}

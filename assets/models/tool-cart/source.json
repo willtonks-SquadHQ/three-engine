@@ -1,0 +1,8 @@
+{
+ "title": "Tool Cart",
+ "author": "Savva Zakharov",
+ "licence": "CC0 1.0",
+ "url": "https://polyhaven.com/a/tool_cart",
+ "via": "Poly Haven public API (api.polyhaven.com/files/tool_cart), 1k glTF joined into one .glb with tools/gltf_to_glb.py; nothing else changed",
+ "fetched": "2026-12-15"
+}

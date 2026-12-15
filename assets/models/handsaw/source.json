@@ -1,0 +1,8 @@
+{
+ "title": "Handsaw Wood",
+ "author": "Konrad Sza\u0142ankiewicz",
+ "licence": "CC0 1.0",
+ "url": "https://polyhaven.com/a/handsaw_wood",
+ "via": "Poly Haven public API (api.polyhaven.com/files/handsaw_wood), 1k glTF joined into one .glb with tools/gltf_to_glb.py; nothing else changed",
+ "fetched": "2026-12-15"
+}

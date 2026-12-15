@@ -1,0 +1,18 @@
+{
+ "id": "iron-gate",
+ "name": "Iron gate",
+ "about": "A large wrought-iron double gate.",
+ "tags": [
+  "building",
+  "fencing",
+  "iron",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Large Iron Gate",
+  "author": "Josh Dean",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/large_iron_gate"
+ }
+}

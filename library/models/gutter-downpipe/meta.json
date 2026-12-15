@@ -1,0 +1,19 @@
+{
+ "id": "gutter-downpipe",
+ "name": "Gutter and downpipe",
+ "about": "Modular metal gutter and downpipe pieces.",
+ "tags": [
+  "building",
+  "roof",
+  "plumbing",
+  "steel",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Modular Metal Gutter",
+  "author": "Maxim Domnin",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/modular_metal_gutter"
+ }
+}

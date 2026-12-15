@@ -1,0 +1,18 @@
+{
+ "id": "tool-cart",
+ "name": "Tool cart",
+ "about": "A steel workshop tool cart on castors.",
+ "tags": [
+  "workshop",
+  "storage",
+  "trade",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Tool Cart",
+  "author": "Savva Zakharov",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/tool_cart"
+ }
+}

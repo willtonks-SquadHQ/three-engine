@@ -1,0 +1,18 @@
+{
+ "id": "watering-can",
+ "name": "Watering can",
+ "about": "A galvanised metal watering can.",
+ "tags": [
+  "garden",
+  "metal",
+  "outdoor",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Watering Can Metal 01",
+  "author": "Charles Nderitu",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/watering_can_metal_01"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "manhole-cover",
+ "name": "Manhole cover",
+ "about": "A cast-iron water manhole cover in its frame.",
+ "tags": [
+  "services",
+  "street",
+  "civil",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Water Manhole Cover",
+  "author": "Raunox",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/water_manhole_cover"
+ }
+}

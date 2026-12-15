@@ -1,0 +1,18 @@
+{
+ "id": "garden-hose",
+ "name": "Garden hose",
+ "about": "A garden hose coiled on a wall-mounted reel.",
+ "tags": [
+  "garden",
+  "landscape",
+  "outdoor",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Garden Hose Wall Mounted 01",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/garden_hose_wall_mounted_01"
+ }
+}

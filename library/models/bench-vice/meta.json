@@ -1,0 +1,18 @@
+{
+ "id": "bench-vice",
+ "name": "Bench vice",
+ "about": "A cast-iron bench vice with its screw handle (rigged).",
+ "tags": [
+  "tool",
+  "workshop",
+  "trade",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Bench Vice 01",
+  "author": "Yann Kervran, Antanas Kep",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/bench_vice_01"
+ }
+}

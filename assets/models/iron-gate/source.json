@@ -1,0 +1,8 @@
+{
+ "title": "Large Iron Gate",
+ "author": "Josh Dean",
+ "licence": "CC0 1.0",
+ "url": "https://polyhaven.com/a/large_iron_gate",
+ "via": "Poly Haven public API (api.polyhaven.com/files/large_iron_gate), 1k glTF joined into one .glb with tools/gltf_to_glb.py; nothing else changed",
+ "fetched": "2026-12-15"
+}

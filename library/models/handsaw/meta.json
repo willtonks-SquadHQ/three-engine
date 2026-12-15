@@ -1,0 +1,18 @@
+{
+ "id": "handsaw",
+ "name": "Handsaw",
+ "about": "A timber-handled carpenter's handsaw.",
+ "tags": [
+  "tool",
+  "trade",
+  "timber",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Handsaw Wood",
+  "author": "Konrad Szałankiewicz",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/handsaw_wood"
+ }
+}

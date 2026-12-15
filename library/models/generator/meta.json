@@ -1,0 +1,18 @@
+{
+ "id": "generator",
+ "name": "Portable generator",
+ "about": "A framed portable petrol generator, as on any site without power.",
+ "tags": [
+  "site",
+  "power",
+  "equipment",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Portable Generator",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/portable_generator"
+ }
+}

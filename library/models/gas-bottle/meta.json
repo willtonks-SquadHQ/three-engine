@@ -1,0 +1,18 @@
+{
+ "id": "gas-bottle",
+ "name": "Gas bottle",
+ "about": "A steel LPG gas bottle with its valve.",
+ "tags": [
+  "services",
+  "gas",
+  "site",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Propane Tank",
+  "author": "Slinc",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/propane_tank"
+ }
+}

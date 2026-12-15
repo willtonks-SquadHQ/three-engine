@@ -1,0 +1,18 @@
+{
+ "id": "chainlink-fence",
+ "name": "Chain-link fence",
+ "about": "Modular chain-link fence panels and posts: site boundaries and hoarding.",
+ "tags": [
+  "site",
+  "fencing",
+  "steel",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Modular Chainlink Fence",
+  "author": "James Ray Cock, Amal Kumar",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/modular_chainlink_fence"
+ }
+}

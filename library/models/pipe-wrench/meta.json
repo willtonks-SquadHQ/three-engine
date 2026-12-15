@@ -1,0 +1,18 @@
+{
+ "id": "pipe-wrench",
+ "name": "Pipe wrench",
+ "about": "A heavy plumber's pipe wrench.",
+ "tags": [
+  "tool",
+  "plumbing",
+  "trade",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Pipe Wrench",
+  "author": "Will Evarts",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/pipe_wrench"
+ }
+}

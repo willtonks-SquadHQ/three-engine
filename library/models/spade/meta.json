@@ -1,0 +1,18 @@
+{
+ "id": "spade",
+ "name": "Spade",
+ "about": "A rusted garden spade with a timber D-handle.",
+ "tags": [
+  "tool",
+  "garden",
+  "landscape",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Rusted Spade 01",
+  "author": "Blemonade",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rusted_spade_01"
+ }
+}

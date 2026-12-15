@@ -1,0 +1,18 @@
+{
+ "id": "extension-ladder",
+ "name": "Extension ladder",
+ "about": "An aluminium sectioned extension ladder.",
+ "tags": [
+  "tool",
+  "site",
+  "access",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Ladder Sectioned 01",
+  "author": "MP",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/ladder_sectioned_01"
+ }
+}

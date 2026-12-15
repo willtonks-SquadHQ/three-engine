@@ -1,0 +1,18 @@
+{
+ "id": "power-poles",
+ "name": "Power poles",
+ "about": "Modular timber electricity poles with cross-arms and insulators.",
+ "tags": [
+  "services",
+  "street",
+  "electrical",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Modular Electricity Poles",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/modular_electricity_poles"
+ }
+}

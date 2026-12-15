@@ -1,0 +1,19 @@
+{
+ "id": "jersey-barrier",
+ "name": "Concrete barrier",
+ "about": "A precast concrete road (Jersey) barrier.",
+ "tags": [
+  "site",
+  "civil",
+  "concrete",
+  "safety",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Concrete Road Barrier 02",
+  "author": "Amal Kumar",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/concrete_road_barrier_02"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "roller-door",
+ "name": "Roller doors",
+ "about": "Two steel roller doors: one clean, one covered in graffiti.",
+ "tags": [
+  "building",
+  "door",
+  "steel",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Rollershutter Door",
+  "author": "MP",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rollershutter_door"
+ }
+}

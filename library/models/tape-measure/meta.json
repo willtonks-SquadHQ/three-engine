@@ -1,0 +1,18 @@
+{
+ "id": "tape-measure",
+ "name": "Tape measure",
+ "about": "A retractable tape measure with its blade pulled out a little.",
+ "tags": [
+  "tool",
+  "trade",
+  "site",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Measuring Tape 01",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/measuring_tape_01"
+ }
+}

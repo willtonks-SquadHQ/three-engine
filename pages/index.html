@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>three.js library</title>
+<style>
+:root { color-scheme: dark; --bg: #101216; --card: #181b21; --text: #eef0f3; --muted: #a3a9b4; --line: rgba(255, 255, 255, .12); --accent: #ff7a3d; --focus: #ffd166; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header, main { max-width: 1280px; margin: 0 auto; padding: 24px 20px; }
+h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 44px); line-height: 1.05; }
+header p { margin: 0 0 16px; max-width: 70ch; color: var(--muted); }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bar input { flex: 1 1 220px; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); font: inherit; font-size: 16px; }
+.chip, .studio { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: inherit; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #16181d; font-weight: 600; }
+.studio { border-color: var(--accent); }
+.count { color: var(--muted); font-size: 14px; margin: 16px 0 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.grid h2 { margin: 28px 0 0; grid-column: 1 / -1; font-size: 20px; }
+.card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card); }
+.card a.shot { display: block; aspect-ratio: 10 / 7; background: #0b0c0f center / cover no-repeat; }
+.card a.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .none { display: grid; place-items: center; height: 100%; color: var(--muted); font-size: 13px; }
+.card div { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.card h3 { margin: 0; font-size: 16px; }
+.card h3 a { color: inherit; text-decoration: none; }
+.card p { margin: 0; font-size: 13px; color: var(--muted); }
+.card .lic { margin-top: auto; padding-top: 6px; font-size: 12px; }
+.card .lic a { color: var(--muted); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>three.js library</h1>
+  <p>{{count}} shapes, models and scenes for three.js r187: three.js's own shapes and add-ons, free models with their licences, a builder shelf and designs made here. Every page works offline. Open a card to turn the shape in 3D, or browse the code-made shapes side by side in the studio.</p>
+  <div class="bar">
+    <input type="search" placeholder="Find a shape, a tag or a licence" aria-label="Find a shape, a tag or a licence" data-q>
+    <a class="studio" href="studio.html">Open the studio</a>
+  </div>
+  <div class="bar" style="margin-top:8px" data-chips></div>
+  <p class="count" data-count aria-live="polite"></p>
+</header>
+<main>
+  <ul class="grid" data-grid></ul>
+</main>
+<script type="application/json" id="data">{{data}}</script>
+<script>
+{
+  const data = JSON.parse(document.getElementById('data').textContent);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const shelves = [...new Set(data.map((d) => d.shelf))];
+  const chips = document.querySelector('[data-chips]'), grid = document.querySelector('[data-grid]'), q = document.querySelector('[data-q]'), count = document.querySelector('[data-count]');
+  let shelf = '';
+  chips.innerHTML = ['All', ...shelves].map((s) => '<button type="button" class="chip" aria-pressed="' + (s === 'All') + '" data-shelf="' + esc(s === 'All' ? '' : s) + '">' + esc(s) + '</button>').join('');
+  function card(d) {
+    const shot = d.thumb ? '<img src="' + esc(d.thumb) + '" alt="" loading="lazy" width="500" height="350">' : '<span class="none">No thumbnail yet</span>';
+    return '<li class="card"><a class="shot" href="pages/' + esc(d.id) + '.html" tabindex="-1" aria-hidden="true">' + shot + '</a><div>' +
+      '<h3><a href="pages/' + esc(d.id) + '.html">' + esc(d.name) + '</a></h3><p>' + esc(d.about) + '</p>' +
+      '<p class="lic"><a href="' + esc(d.url) + '">' + esc(d.licence) + '</a>' + (d.studio ? ' · <a href="studio.html#' + esc(d.id) + '">studio</a>' : '') + '</p></div></li>';
+  }
+  function draw() {
+    const term = q.value.trim().toLowerCase();
+    const shown = data.filter((d) => (!shelf || d.shelf === shelf) && (!term || (d.name + ' ' + d.tags.join(' ') + ' ' + d.licence + ' ' + d.shelf).toLowerCase().includes(term)));
+    let html = '', last = '';
+    shown.forEach((d) => { if (d.shelf !== last) { html += '<h2>' + esc((last = d.shelf)) + '</h2>'; } html += card(d); });
+    grid.innerHTML = html || '<li>Nothing matches.</li>';
+    count.textContent = shown.length + ' of ' + data.length + ' shown';
+  }
+  chips.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-shelf]'); if (!b) return;
+    shelf = b.dataset.shelf;
+    chips.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+    draw();
+  });
+  q.addEventListener('input', draw);
+  draw();
+}
+</script>
+</body>
+</html>

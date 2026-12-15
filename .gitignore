@@ -1,0 +1,3 @@
+# Built output: rebuild with tools/build.py (each page is 2 to 6 MiB, mostly three.js)
+gallery/pages/
+.build/

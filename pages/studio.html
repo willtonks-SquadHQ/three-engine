@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape studio · three.js library</title>
+<style>
+:root {
+  color-scheme: dark;
+  --stage: #15171c; --text: #eef0f3; --muted: #a3a9b4; --panel: rgba(21, 23, 28, .82); --side: #101216; --line: rgba(255, 255, 255, .14);
+  --ink: #2b2f38; --accent: #ff7a3d; --accent-2: #3fb8af; --paper: #e9e4da; --metal: #b9bec7; --glass: #9fd3ff; --focus: #ffd166;
+}
+:root.is-light { color-scheme: light; --stage: #eceae6; --text: #16181d; --muted: #555b66; --panel: rgba(255, 255, 255, .82); --side: #f7f6f3; --line: rgba(0, 0, 0, .12); }
+* { box-sizing: border-box; min-width: 0; }
+html, body { height: 100%; margin: 0; }
+body { display: grid; grid-template-columns: 280px 1fr; background: var(--stage); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; }
+.side { display: flex; flex-direction: column; height: 100vh; border-right: 1px solid var(--line); background: var(--side); }
+.side header { padding: 16px; border-bottom: 1px solid var(--line); }
+.side h1 { margin: 0 0 8px; font-size: 18px; }
+.side h1 a { color: inherit; }
+.side input { width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--text); font: inherit; font-size: 16px; }
+.side ul { flex: 1; overflow: auto; margin: 0; padding: 8px; list-style: none; }
+.side .group { margin: 14px 8px 4px; color: var(--accent); font-size: 12px; font-weight: 700; }
+.side li button { width: 100%; min-height: 40px; padding: 6px 10px; border: 0; border-radius: 8px; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.side li button:hover { background: var(--line); }
+.side li button[aria-current="true"] { background: var(--accent); color: #16181d; font-weight: 600; }
+.view { position: relative; height: 100vh; }
+.view canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.card { position: absolute; left: 16px; bottom: 16px; max-width: min(420px, calc(100% - 32px)); padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); backdrop-filter: blur(10px); }
+.card h2 { margin: 0; font-size: 20px; }
+.card p { margin: 4px 0 0; }
+.card .shelf { color: var(--accent); font-size: 13px; font-weight: 600; margin: 0 0 6px; }
+.card .src { color: var(--muted); font-size: 13px; }
+.tools { position: absolute; top: 16px; right: 16px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.tools button, .tools a { min-height: 44px; min-width: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font: inherit; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.tools button[aria-pressed="true"] { border-color: var(--accent); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 760px) {
+  body { grid-template-columns: 1fr; grid-template-rows: 58vh 1fr; overflow: auto; }
+  .view { order: -1; height: 58vh; }
+  .side { height: auto; border-right: 0; border-top: 1px solid var(--line); }
+  .card { position: static; max-width: none; margin: 0; border-radius: 0; border-width: 1px 0 0; }
+}
+</style>
+</head>
+<body>
+<aside class="side" aria-label="Shapes">
+  <header>
+    <h1><a href="index.html">three.js library</a> · studio</h1>
+    <label for="q" class="sr">Find a shape</label>
+    <input id="q" type="search" placeholder="Find a shape" data-search autocomplete="off">
+  </header>
+  <ul data-list></ul>
+</aside>
+<main class="view" data-three-scene>
+  <canvas aria-label="3D view of the chosen shape. Drag to turn it, pinch or scroll to zoom." role="img"></canvas>
+  <section class="card" aria-live="polite">
+    <p class="shelf" data-shelf></p>
+    <h2 data-name>Loading…</h2>
+    <p data-about></p>
+    <p class="src" data-source></p>
+  </section>
+  <nav class="tools" aria-label="View controls">
+    <button type="button" data-act="rotate" aria-pressed="true">Turn</button>
+    <button type="button" data-act="wire" aria-pressed="false">Wireframe</button>
+    <button type="button" data-act="light" aria-pressed="false">Light stage</button>
+    <button type="button" data-act="reset">Reset view</button>
+  </nav>
+</main>
+<script type="application/json" id="studio-data">{{data}}</script>
+<!--three-->
+</body>
+</html>

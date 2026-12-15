@@ -1,0 +1,16 @@
+{
+ "id": "extruded-headline",
+ "name": "Extruded headline",
+ "about": "A two-line TextGeometry (newlines work) in Droid Sans Bold. TextGeometry makes two material groups: 0 for the front and back faces, 1 for the sides, so the face and the depth can differ in colour.",
+ "tags": [
+  "3d text",
+  "headline",
+  "material groups"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TextGeometry + FontLoader",
+  "licence": "MIT (three.js r187); font Apache 2.0 (The Android Open Source Project)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/TextGeometry.js"
+ }
+}

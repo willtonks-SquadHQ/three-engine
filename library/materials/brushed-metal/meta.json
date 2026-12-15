@@ -1,0 +1,17 @@
+{
+ "id": "brushed-metal",
+ "name": "Brushed metal (anisotropy)",
+ "about": "MeshPhysicalMaterial's anisotropy stretches highlights in one direction, the way brushed or turned metal reflects. The direction follows the mesh's UVs; anisotropyRotation turns it. Left: none; right: anisotropy 1.",
+ "tags": [
+  "anisotropy",
+  "metal",
+  "brushed",
+  "physical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshPhysicalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ }
+}

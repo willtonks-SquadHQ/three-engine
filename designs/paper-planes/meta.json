@@ -1,0 +1,17 @@
+{
+ "id": "paper-planes",
+ "name": "Paper plane flock",
+ "about": "240 folded paper darts flocking by the three boids rules, banking into their turns in a warm afternoon sky.",
+ "tags": [
+  "boids",
+  "flocking",
+  "instanced",
+  "paper"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

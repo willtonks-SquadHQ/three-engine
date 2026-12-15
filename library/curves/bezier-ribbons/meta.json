@@ -1,0 +1,16 @@
+{
+ "id": "bezier-ribbons",
+ "name": "Bézier ribbons",
+ "about": "CubicBezierCurve3(start, control1, control2, end): two control points pull the curve without it passing through them. A fountain of ribbons sharing a start, each with its own control points shown.",
+ "tags": [
+  "bezier",
+  "ribbon",
+  "control points"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.CubicBezierCurve3",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/extras/curves/CubicBezierCurve3"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "sky-city-street",
+ "name": "City street sky",
+ "about": "A city street between buildings: busy, contrasty reflections. Lights four spheres: chrome, glossy paint, satin and rough clay.",
+ "tags": [
+  "hdri",
+  "environment",
+  "lighting",
+  "reflection"
+ ],
+ "zoom": 1.3,
+ "source": {
+  "kind": "texture",
+  "title": "Urban Street 01",
+  "author": "Andreas Mischok",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/urban_street_01"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "edge-split",
+ "name": "Edge split",
+ "about": "EdgeSplitModifier.modify(geometry, cutOffAngle) splits a smooth-shaded mesh along edges sharper than the angle, so flat faces stay crisp while curves stay smooth. Left: smooth everywhere (smeared); right: split at 30 degrees.",
+ "tags": [
+  "normals",
+  "shading",
+  "hard edges"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "EdgeSplitModifier",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/modifiers/EdgeSplitModifier.js"
+ }
+}

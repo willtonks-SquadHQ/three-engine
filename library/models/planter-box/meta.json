@@ -1,0 +1,18 @@
+{
+ "id": "planter-box",
+ "name": "Planter box",
+ "about": "A timber planter box filled with soil.",
+ "tags": [
+  "garden",
+  "timber",
+  "outdoor",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Planter Box 01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/planter_box_01"
+ }
+}

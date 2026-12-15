@@ -1,0 +1,19 @@
+{
+ "id": "tex-plaster",
+ "name": "Grey plaster texture",
+ "about": "A smooth troweled grey plaster wall with soft variation.",
+ "tags": [
+  "plaster",
+  "wall",
+  "render",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Grey Plaster",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/grey_plaster"
+ }
+}

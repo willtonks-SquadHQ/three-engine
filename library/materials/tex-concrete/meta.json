@@ -1,0 +1,19 @@
+{
+ "id": "tex-concrete",
+ "name": "Concrete texture",
+ "about": "Plain off-form concrete with small blowholes and form marks.",
+ "tags": [
+  "concrete",
+  "slab",
+  "wall",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Concrete",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/concrete"
+ }
+}

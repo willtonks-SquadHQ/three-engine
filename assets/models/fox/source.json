@@ -1,0 +1,8 @@
+{
+ "title": "Fox",
+ "author": "PixelMannen, tomkranis, @AsoboStudio and @scurest",
+ "licence": "CC BY 4.0 + CC0 1.0",
+ "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox",
+ "via": "raw .glb from the repo's Models/Fox/glTF-Binary folder, not changed. Credits from its metadata.json: Model: PixelMannen (CC0-1.0, 2014); Rigging & Animation: tomkranis (CC-BY-4.0, 2014); Conversion to glTF: @AsoboStudio and @scurest (CC-BY-4.0, 2017)",
+ "fetched": "2026-12-15"
+}

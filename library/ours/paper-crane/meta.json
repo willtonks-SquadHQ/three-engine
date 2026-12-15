@@ -1,0 +1,18 @@
+{
+ "id": "paper-crane",
+ "name": "Folded paper bird",
+ "about": "A crane-like bird of flat paper folds, coloured inside the creases, with wings that flap slowly.",
+ "tags": [
+  "paper",
+  "origami",
+  "folds",
+  "flat shading"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/core/BufferGeometry"
+ },
+ "zoom": 0.9
+}

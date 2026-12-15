@@ -1,0 +1,17 @@
+{
+ "id": "shape",
+ "name": "Shape",
+ "about": "ShapeGeometry(shapes, curveSegments) fills a flat 2D Shape drawn with moveTo, lineTo, quadraticCurveTo and bezierCurveTo. Holes go in shape.holes. A flat leaf here, layered.",
+ "tags": [
+  "2d",
+  "path",
+  "bezier",
+  "flat"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.ShapeGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ShapeGeometry"
+ }
+}

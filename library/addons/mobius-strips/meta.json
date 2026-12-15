@@ -1,0 +1,17 @@
+{
+ "id": "mobius-strips",
+ "name": "Möbius strips",
+ "about": "ParametricFunctions.mobius (a flat strip) and mobius3d (a strip with thickness) through ParametricGeometry: one side, one edge, a half twist.",
+ "tags": [
+  "parametric",
+  "twist",
+  "loop"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "ParametricGeometry + ParametricFunctions.mobius, mobius3d",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/ParametricFunctions.js"
+ },
+ "float": true
+}

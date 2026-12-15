@@ -1,0 +1,17 @@
+{
+ "id": "scaffold-bay",
+ "name": "Scaffold bay",
+ "about": "One tube-and-fitting bay two lifts high: standards on base plates and sole boards, ledgers, transoms, a face brace, planked decks, toe boards and guardrails.",
+ "tags": [
+  "scaffold",
+  "safety",
+  "tube",
+  "temporary works"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: tube and fitting scaffold bay",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sphere",
+ "name": "Sphere",
+ "about": "SphereGeometry(radius, widthSegments, heightSegments, phiStart, phiLength, thetaStart, thetaLength). The phi and theta ranges cut it: a dome, a band or a sphere with a wedge taken out.",
+ "tags": [
+  "globe",
+  "dome",
+  "segments"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.SphereGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/SphereGeometry"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "sheen-chair",
+ "name": "Sheen chair",
+ "about": "An upholstered chair whose fabric uses glTF's sheen extension, the soft rim light of velvet and cloth.",
+ "tags": [
+  "sheen",
+  "fabric",
+  "furniture",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Sheen Chair",
+  "author": "Eric Chadwick",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair"
+ }
+}

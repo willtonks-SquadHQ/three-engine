@@ -1,0 +1,18 @@
+{
+ "id": "picnic-table",
+ "name": "Picnic table",
+ "about": "A timber picnic table with bench seats joined to the top.",
+ "tags": [
+  "timber",
+  "outdoor",
+  "furniture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Wooden Picnic Table",
+  "author": "Ulan Cabanilla",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_picnic_table"
+ }
+}

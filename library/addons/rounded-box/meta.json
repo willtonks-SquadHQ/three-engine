@@ -1,0 +1,16 @@
+{
+ "id": "rounded-box",
+ "name": "Rounded box",
+ "about": "RoundedBoxGeometry(width, height, depth, segments, radius): a box with every edge and corner rounded. segments sets how smooth the rounding is; radius how big.",
+ "tags": [
+  "box",
+  "soft",
+  "toy blocks"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "RoundedBoxGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/RoundedBoxGeometry.js"
+ }
+}

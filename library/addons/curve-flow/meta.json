@@ -1,0 +1,17 @@
+{
+ "id": "curve-flow",
+ "name": "Flow along a curve",
+ "about": "Flow (from CurveModifier) bends a mesh along a curve in the vertex shader; moveAlongCurve(amount) slides it round. Here a jointed train of blocks runs round a closed loop.",
+ "tags": [
+  "deform",
+  "path",
+  "animated",
+  "shader"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "Flow (CurveModifier)",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/modifiers/CurveModifier.js"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "crystal-cluster",
+ "name": "Crystal cluster",
+ "about": "Six-sided crystals with pointed tips fanning out of a rock, glassy and iridescent with a glowing core in each.",
+ "tags": [
+  "crystal",
+  "glass",
+  "transmission",
+  "lathe"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ }
+}

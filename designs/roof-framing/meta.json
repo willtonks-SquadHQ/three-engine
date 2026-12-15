@@ -1,0 +1,17 @@
+{
+ "id": "roof-framing",
+ "name": "Roof framing explainer",
+ "about": "Trusses drop onto the top plates one at a time at 600 centres, speed-brace straps go on, battens slide across and roof sheets slide down, then it winds back and builds again.",
+ "tags": [
+  "builder",
+  "roof",
+  "trusses",
+  "explainer"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/Group"
+ }
+}

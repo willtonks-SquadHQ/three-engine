@@ -1,0 +1,17 @@
+{
+ "id": "toon-steps",
+ "name": "Toon shading",
+ "about": "MeshToonMaterial with a gradientMap: a tiny DataTexture (here 4 pixels, made in code) decides how many flat bands of light the shading falls into. NearestFilter keeps the bands hard.",
+ "tags": [
+  "toon",
+  "cel shading",
+  "gradient map",
+  "stylised"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshToonMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshToonMaterial"
+ }
+}

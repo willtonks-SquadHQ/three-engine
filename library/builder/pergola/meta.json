@@ -1,0 +1,16 @@
+{
+ "id": "pergola",
+ "name": "Pergola",
+ "about": "Four posts on stirrups, doubled beams bolted either side, rafters at 600 centres with overhangs, and knee braces.",
+ "tags": [
+  "pergola",
+  "timber",
+  "outdoor"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: pergola framing",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

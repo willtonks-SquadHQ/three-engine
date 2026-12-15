@@ -1,0 +1,19 @@
+{
+ "id": "sky-overcast",
+ "name": "Overcast hillside sky",
+ "about": "A grey overcast sky over open land: soft light with almost no shadow. Lights four spheres: chrome, glossy paint, satin and rough clay.",
+ "tags": [
+  "hdri",
+  "environment",
+  "lighting",
+  "reflection"
+ ],
+ "zoom": 1.3,
+ "source": {
+  "kind": "texture",
+  "title": "Kloofendal Overcast",
+  "author": "Greg Zaal",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/kloofendal_overcast"
+ }
+}

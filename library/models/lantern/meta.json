@@ -1,0 +1,19 @@
+{
+ "id": "lantern",
+ "name": "Lantern",
+ "about": "An old metal hurricane lantern with a glass chimney.",
+ "tags": [
+  "light",
+  "metal",
+  "glass",
+  "prop",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Lantern 01",
+  "author": "Rajil Jose Macatangay",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Lantern_01"
+ }
+}

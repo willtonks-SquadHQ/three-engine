@@ -1,0 +1,15 @@
+{
+ "id": "cone",
+ "name": "Cone",
+ "about": "ConeGeometry(radius, height, radialSegments, heightSegments, openEnded). Few radial segments make a pyramid: 3 gives a three-sided one, 4 a square one.",
+ "tags": [
+  "pyramid",
+  "spike"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.ConeGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ConeGeometry"
+ }
+}

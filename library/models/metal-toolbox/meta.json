@@ -1,0 +1,18 @@
+{
+ "id": "metal-toolbox",
+ "name": "Metal toolbox",
+ "about": "A painted steel toolbox with a carry handle and latches.",
+ "tags": [
+  "tool",
+  "metal",
+  "prop",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Metal Toolbox",
+  "author": "Mateusz Sadek",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/metal_toolbox"
+ }
+}

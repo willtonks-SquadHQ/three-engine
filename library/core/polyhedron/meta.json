@@ -1,0 +1,17 @@
+{
+ "id": "polyhedron",
+ "name": "Polyhedron",
+ "about": "PolyhedronGeometry(vertices, indices, radius, detail) builds any convex solid from a list of corner points and the triangles joining them, then pushes it out to a sphere of the given radius. Here: a triangular bipyramid made by hand.",
+ "tags": [
+  "custom",
+  "vertices",
+  "indices"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.PolyhedronGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/PolyhedronGeometry"
+ },
+ "float": true
+}

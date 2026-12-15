@@ -1,0 +1,18 @@
+{
+ "id": "hand-truck",
+ "name": "Hand truck",
+ "about": "A two-wheeled steel hand truck for moving heavy loads.",
+ "tags": [
+  "tool",
+  "metal",
+  "site",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Hand Truck",
+  "author": "Mutanzom3D",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/hand_truck"
+ }
+}

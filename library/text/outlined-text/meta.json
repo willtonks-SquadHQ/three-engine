@@ -1,0 +1,19 @@
+{
+ "id": "outlined-text",
+ "name": "Outlined text",
+ "about": "EdgesGeometry run over a TextGeometry keeps only the sharp edges of the letters, giving a technical-drawing outline; LineSegments2 and LineMaterial make the lines wider than 1 px. A dark solid behind gives depth. Font: Droid Sans Mono.",
+ "tags": [
+  "3d text",
+  "outline",
+  "edges",
+  "mono"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TextGeometry + EdgesGeometry",
+  "licence": "MIT (three.js r187); font Apache 2.0 (The Android Open Source Project)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/TextGeometry.js"
+ },
+ "float": true,
+ "zoom": 0.95
+}

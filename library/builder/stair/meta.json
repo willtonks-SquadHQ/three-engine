@@ -1,0 +1,18 @@
+{
+ "id": "stair",
+ "name": "Timber stair",
+ "about": "A straight stair worked out from rise and going: 14 risers of 175 mm over 250 mm goings, cut stringers and open hardwood treads with a nosing.",
+ "tags": [
+  "stair",
+  "timber",
+  "stringer",
+  "treads"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: stair from rise and going",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ },
+ "zoom": 0.92
+}

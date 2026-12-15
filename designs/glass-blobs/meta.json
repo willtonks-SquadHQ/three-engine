@@ -1,0 +1,17 @@
+{
+ "id": "glass-blobs",
+ "name": "Glass blobs",
+ "about": "Metaballs in clear dispersive glass drifting and merging in front of bold coloured bars, so the refraction bends them.",
+ "tags": [
+  "metaballs",
+  "marching cubes",
+  "glass",
+  "transmission"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#examples/en/objects/MarchingCubes"
+ }
+}

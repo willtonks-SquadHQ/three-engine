@@ -1,0 +1,17 @@
+{
+ "id": "roof-hip",
+ "name": "Hip roof",
+ "about": "Four planes rising from one eaves line: two trapezoids and two triangular hip ends meet a ridge, with hip capping and gutters.",
+ "tags": [
+  "roof",
+  "form",
+  "hip",
+  "massing"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: hip roof form from an eaves outline",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/BoxGeometry"
+ }
+}

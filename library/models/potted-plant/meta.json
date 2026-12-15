@@ -1,0 +1,17 @@
+{
+ "id": "potted-plant",
+ "name": "Potted plant",
+ "about": "A leafy indoor plant in a plain pot, with alpha-cut leaves.",
+ "tags": [
+  "plant",
+  "interior",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Potted Plant 02",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/potted_plant_02"
+ }
+}

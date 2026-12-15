@@ -1,0 +1,17 @@
+{
+ "id": "car-paint",
+ "name": "Car paint (clearcoat)",
+ "about": "MeshPhysicalMaterial's clearcoat adds a second, glossy layer over the base: a metallic, slightly rough base under a mirror-smooth coat is how car paint looks. clearcoatRoughness sets the coat's gloss.",
+ "tags": [
+  "clearcoat",
+  "paint",
+  "metallic",
+  "physical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshPhysicalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ }
+}

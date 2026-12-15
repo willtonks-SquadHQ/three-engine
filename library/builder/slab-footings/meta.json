@@ -1,0 +1,17 @@
+{
+ "id": "slab-footings",
+ "name": "Slab and footings, cut away",
+ "about": "A slab on ground with edge and internal beams and pad footings; one corner is left off to show the vapour barrier and the mesh on chairs.",
+ "tags": [
+  "concrete",
+  "slab",
+  "footings",
+  "cutaway"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: slab on ground cutaway",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "mobius-tiles",
+ "name": "Möbius tiles",
+ "about": "Eight hundred and forty small tiles laid round a Möbius loop with one InstancedMesh: each tile's position and angle come from the strip's own surface, so the half-twist shows in the tiles.",
+ "tags": [
+  "instancing",
+  "mobius",
+  "tiles",
+  "matrix"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "InstancedMesh along a Möbius strip",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ },
+ "float": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "tex-red-brick",
+ "name": "Red brick texture",
+ "about": "Red clay bricks in stretcher bond with recessed mortar joints.",
+ "tags": [
+  "brick",
+  "masonry",
+  "wall",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Red Brick 03",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/red_brick_03"
+ }
+}

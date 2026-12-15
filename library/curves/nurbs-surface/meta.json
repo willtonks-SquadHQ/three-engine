@@ -1,0 +1,17 @@
+{
+ "id": "nurbs-surface",
+ "name": "NURBS surface",
+ "about": "NURBSSurface(degree1, degree2, knots1, knots2, controlPoints) from the curves add-ons, sampled through ParametricGeometry. The control net (dots and lines) pulls the smooth sheet without touching it.",
+ "tags": [
+  "nurbs",
+  "surface",
+  "control net",
+  "cad"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "NURBSSurface + ParametricGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/curves/NURBSSurface.js"
+ }
+}

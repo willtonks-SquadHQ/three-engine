@@ -1,0 +1,17 @@
+{
+ "id": "roughness-metalness",
+ "name": "Roughness and metalness grid",
+ "about": "MeshStandardMaterial's two main dials in a grid: roughness rises left to right (mirror to matte), metalness rises bottom to top (plastic to metal). The environment map supplies the reflections.",
+ "tags": [
+  "pbr",
+  "roughness",
+  "metalness",
+  "chart"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshStandardMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshStandardMaterial"
+ }
+}

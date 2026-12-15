@@ -1,0 +1,17 @@
+{
+ "id": "corrugated-sheet",
+ "name": "Corrugated roof sheets",
+ "about": "The classic sine profile extruded to length: three sheets lapped by one corrugation over timber battens.",
+ "tags": [
+  "roofing",
+  "sheet",
+  "profile",
+  "extrude"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: corrugated profile as an extruded Shape",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "morph-cube",
+ "name": "Morph cube",
+ "about": "A cube that swells and folds between shapes using morph targets driven by an animation.",
+ "tags": [
+  "morph targets",
+  "animation",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Animated Morph Cube",
+  "author": "Microsoft",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnimatedMorphCube"
+ },
+ "float": true,
+ "zoom": 0.8
+}

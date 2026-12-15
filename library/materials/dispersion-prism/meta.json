@@ -1,0 +1,17 @@
+{
+ "id": "dispersion-prism",
+ "name": "Dispersion prism",
+ "about": "MeshPhysicalMaterial's dispersion splits light into colours by wavelength as it refracts, like a prism. It needs transmission and works best with some thickness and a busy background to bend.",
+ "tags": [
+  "dispersion",
+  "prism",
+  "rainbow",
+  "physical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshPhysicalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ }
+}

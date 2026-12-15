@@ -1,0 +1,17 @@
+{
+ "id": "voxel-island",
+ "name": "Voxel island",
+ "about": "A floating island of cubes from simplex noise: sand, grass, rock and snow on top, a craggy underside and a few cube trees, all one instanced mesh.",
+ "tags": [
+  "voxel",
+  "instanced",
+  "noise",
+  "terrain"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

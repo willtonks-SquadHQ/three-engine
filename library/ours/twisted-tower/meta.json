@@ -1,0 +1,17 @@
+{
+ "id": "twisted-tower",
+ "name": "Twisted tower",
+ "about": "Sixty-four rounded slabs stacked and turned a little more each floor, narrowing and warming in colour towards the top, with a slow wave through the twist.",
+ "tags": [
+  "instanced",
+  "tower",
+  "twist",
+  "architecture"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

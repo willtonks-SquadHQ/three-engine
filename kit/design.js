@@ -11,6 +11,10 @@ export function runDesign(build, options = {}) {
     return build(api);
   });
   if (!made) return;
-  // Thumbnails wait a moment so the scene has settled (tools/thumbs.py reads data-ready).
-  setTimeout(() => { document.documentElement.dataset.ready = '1'; }, location.hash === '#thumb' ? 2500 : 0);
+  // Thumbnails wait until the build (and anything it loads) has finished, then a moment more to settle
+  // (tools/thumbs.py reads data-ready). A design that loads assets without returning a promise can set
+  // api.ready itself to a promise that settles when they are in.
+  Promise.resolve(made.api.ready).then(() => {
+    setTimeout(() => { document.documentElement.dataset.ready = '1'; }, location.hash === '#thumb' ? 1500 : 0);
+  });
 }

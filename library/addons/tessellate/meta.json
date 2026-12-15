@@ -1,0 +1,18 @@
+{
+ "id": "tessellate",
+ "name": "Tessellate",
+ "about": "TessellateModifier(maxEdgeLength, maxIterations).modify(geometry) keeps splitting triangles until no edge is longer than maxEdgeLength. That extra detail lets a plain box be pushed into a soft, noisy pebble.",
+ "tags": [
+  "subdivide",
+  "detail",
+  "displace",
+  "noise"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TessellateModifier + SimplexNoise",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/modifiers/TessellateModifier.js"
+ },
+ "float": true
+}

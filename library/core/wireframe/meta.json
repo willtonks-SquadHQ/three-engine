@@ -1,0 +1,16 @@
+{
+ "id": "wireframe",
+ "name": "Wireframe",
+ "about": "WireframeGeometry(geometry) turns every triangle edge into a line, so you can see how a shape is built. Compare with Edges, which keeps only the sharp ones.",
+ "tags": [
+  "triangles",
+  "lines",
+  "mesh structure"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.WireframeGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/WireframeGeometry"
+ }
+}

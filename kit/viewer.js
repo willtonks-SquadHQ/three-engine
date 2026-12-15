@@ -49,11 +49,18 @@ export class Viewer {
     this.palette = {};
     this.readColours();
     new MutationObserver(() => this.readColours())
-      .observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'data-theme'] });
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'style', 'data-mode', 'data-theme'] });
     new ResizeObserver(() => this.resize()).observe(host);
     this.ready = studioEnvironment(r).then((env) => { this.scene.environment = env; this.environment = env; });
     this.resize();
-    r.setAnimationLoop((stamp) => this.tick(stamp));
+    // Draw only while the canvas is on screen and the tab is visible; recover from a lost WebGL context.
+    this.visible = true;
+    const loop = () => r.setAnimationLoop(this.visible && !document.hidden ? (stamp) => this.tick(stamp) : null);
+    new IntersectionObserver((e) => { this.visible = e[0].isIntersecting; loop(); }).observe(host);
+    document.addEventListener('visibilitychange', loop);
+    this.canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); r.setAnimationLoop(null); });
+    this.canvas.addEventListener('webglcontextrestored', loop);
+    loop();
   }
 
   // The page's CSS variables feed the stage and the palette shapes are asked to use.
@@ -61,7 +68,8 @@ export class Viewer {
     ['stage', 'ink', 'accent', 'accent-2', 'paper', 'metal', 'glass'].forEach((name) => {
       this.palette[name.replace('-2', '2')] = cssColour('--' + name);
     });
-    this.scene.background = this.palette.stage;
+    // A shape that set its own backdrop (an HDRI sky texture) keeps it; only a plain colour follows the page.
+    if (!this.scene.background || this.scene.background.isColor) this.scene.background = this.palette.stage;
   }
 
   resize() {
@@ -104,7 +112,8 @@ export class Viewer {
     this.radius = radius;
     this.target = sphere.center.clone();
     const fov = THREE.MathUtils.degToRad(this.camera.fov);
-    const dist = (radius * (meta.zoom || 1.15)) / Math.sin(Math.min(fov, fov * this.camera.aspect) / 2);
+    const hfov = 2 * Math.atan(Math.tan(fov / 2) * this.camera.aspect);
+    const dist = (radius * (meta.zoom || 1.15)) / Math.sin(Math.min(fov, hfov) / 2);
     this.home = new THREE.Vector3(
       Math.sin(AZIMUTH) * Math.cos(ELEVATION), Math.sin(ELEVATION), Math.cos(AZIMUTH) * Math.cos(ELEVATION)
     ).multiplyScalar(dist).add(this.target);

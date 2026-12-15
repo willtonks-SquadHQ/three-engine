@@ -1,0 +1,17 @@
+{
+ "id": "matcap-canvas",
+ "name": "Matcap (drawn in code)",
+ "about": "MeshMatcapMaterial reads all its lighting from one picture of a lit sphere (a 'material capture'), so it needs no lights at all. The matcaps here are painted on a canvas with radial gradients.",
+ "tags": [
+  "matcap",
+  "canvas texture",
+  "unlit",
+  "fast"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshMatcapMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshMatcapMaterial"
+ }
+}

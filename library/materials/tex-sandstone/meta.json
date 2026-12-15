@@ -1,0 +1,19 @@
+{
+ "id": "tex-sandstone",
+ "name": "Sandstone blocks texture",
+ "about": "Dressed sandstone blocks in courses with fine joints.",
+ "tags": [
+  "stone",
+  "masonry",
+  "wall",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Sandstone Blocks 04",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/sandstone_blocks_04"
+ }
+}

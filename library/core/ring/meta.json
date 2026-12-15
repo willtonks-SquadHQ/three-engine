@@ -1,0 +1,16 @@
+{
+ "id": "ring",
+ "name": "Ring",
+ "about": "RingGeometry(innerRadius, outerRadius, thetaSegments, phiSegments, thetaStart, thetaLength): a flat washer, or an arc when thetaLength is short. Stacked arcs make a gauge.",
+ "tags": [
+  "washer",
+  "arc",
+  "gauge"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.RingGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/RingGeometry"
+ }
+}

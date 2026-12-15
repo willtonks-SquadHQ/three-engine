@@ -1,0 +1,18 @@
+{
+ "id": "text-on-a-ring",
+ "name": "Text on a ring",
+ "about": "One TextGeometry per letter, each placed along a circle and turned to face outwards, with spacing taken from each letter's own width (its bounding box) so the gaps look even.",
+ "tags": [
+  "3d text",
+  "path",
+  "circular",
+  "layout"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TextGeometry + FontLoader",
+  "licence": "MIT (three.js r187); font Apache 2.0 (The Android Open Source Project)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/TextGeometry.js"
+ },
+ "float": true
+}

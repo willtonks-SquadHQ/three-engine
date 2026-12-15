@@ -1,0 +1,18 @@
+{
+ "id": "orrery",
+ "name": "Brass orrery",
+ "about": "A clockwork model of a fictitious planetary system on a wooden base: each planet rides its own brass arm, turning at a rate that follows Kepler's third law, round a glowing sun that casts the shadows.",
+ "tags": [
+  "orrery",
+  "brass",
+  "shadows",
+  "bloom",
+  "clockwork"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/lights/PointLight"
+ }
+}

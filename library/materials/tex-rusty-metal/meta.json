@@ -1,0 +1,19 @@
+{
+ "id": "tex-rusty-metal",
+ "name": "Rusty metal texture",
+ "about": "Ribbed steel sheet, like a roller shutter, rusted all over.",
+ "tags": [
+  "metal",
+  "rust",
+  "weathered",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Rusty Metal",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rusty_metal"
+ }
+}

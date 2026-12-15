@@ -1,0 +1,17 @@
+{
+ "id": "extruded-rail",
+ "name": "Extruded rail",
+ "about": "ExtrudeGeometry with extrudePath: instead of pushing a 2D shape straight back, it is swept along a 3D curve. Here an I-beam profile follows a gentle S-bend.",
+ "tags": [
+  "extrude",
+  "path",
+  "beam",
+  "profile"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.ExtrudeGeometry (extrudePath)",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

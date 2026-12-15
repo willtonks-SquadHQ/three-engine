@@ -1,0 +1,19 @@
+{
+ "id": "sky-construction-interior",
+ "name": "Construction interior sky",
+ "about": "Inside a building under construction: bare concrete, openings and work lights. Lights four spheres: chrome, glossy paint, satin and rough clay.",
+ "tags": [
+  "hdri",
+  "environment",
+  "lighting",
+  "reflection"
+ ],
+ "zoom": 1.3,
+ "source": {
+  "kind": "texture",
+  "title": "Interior Construction",
+  "author": "Sergej Majboroda",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/interior_construction"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "klein-bottle",
+ "name": "Klein bottle",
+ "about": "ParametricGeometry(klein, slices, stacks) with three.js's ParametricFunctions.klein: a surface with no inside or outside, which passes through itself to meet its own opening.",
+ "tags": [
+  "parametric",
+  "topology",
+  "surface"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "ParametricGeometry + ParametricFunctions.klein",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/ParametricFunctions.js"
+ },
+ "float": true
+}

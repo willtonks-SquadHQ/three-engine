@@ -1,0 +1,17 @@
+{
+ "id": "helix-spring",
+ "name": "Helix spring",
+ "about": "A custom Curve subclass (getPoint returns a point on a helix) swept by TubeGeometry into a coil spring that squashes and stretches.",
+ "tags": [
+  "helix",
+  "custom curve",
+  "spring",
+  "animated"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.Curve subclass + TubeGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/extras/core/Curve"
+ }
+}

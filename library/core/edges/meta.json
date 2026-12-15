@@ -1,0 +1,16 @@
+{
+ "id": "edges",
+ "name": "Edges",
+ "about": "EdgesGeometry(geometry, thresholdAngle) keeps only the edges where neighbouring faces meet at more than thresholdAngle degrees, so a smooth sphere loses its seams but a box keeps its corners.",
+ "tags": [
+  "outline",
+  "lines",
+  "technical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.EdgesGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/EdgesGeometry"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "velvet-sofa",
+ "name": "Velvet sofa",
+ "about": "A glam velvet sofa with variant fabrics, made for testing sheen in product viewers.",
+ "tags": [
+  "sheen",
+  "fabric",
+  "furniture",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "GlamVelvetSofa",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa"
+ }
+}

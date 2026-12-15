@@ -1,0 +1,17 @@
+{
+ "id": "roof-skillion",
+ "name": "Skillion roof",
+ "about": "A single low-pitch plane falling from a high wall to a low one, with raked side walls and a strip of highlight windows.",
+ "tags": [
+  "roof",
+  "form",
+  "skillion",
+  "modern"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: skillion roof form",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/BoxGeometry"
+ }
+}

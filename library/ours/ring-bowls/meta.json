@@ -1,0 +1,17 @@
+{
+ "id": "ring-bowls",
+ "name": "Bowls of rings",
+ "about": "Three bowls nested together, each made of stacked metal rings following a bowl curve, with a slow ripple running down them.",
+ "tags": [
+  "rings",
+  "instanced",
+  "metal",
+  "ripple"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/TorusGeometry"
+ }
+}

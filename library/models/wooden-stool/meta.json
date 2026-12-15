@@ -1,0 +1,7 @@
+{
+ "id": "wooden-stool",
+ "name": "Wooden stool",
+ "about": "A worn timber stool scanned-quality model with colour, normal and roughness maps at 1k.",
+ "tags": ["furniture", "timber", "pbr", "scanned"],
+ "source": {"kind": "model", "title": "Wooden Stool 02", "author": "Kuutti Siitonen", "licence": "CC0 1.0", "url": "https://polyhaven.com/a/wooden_stool_02"}
+}

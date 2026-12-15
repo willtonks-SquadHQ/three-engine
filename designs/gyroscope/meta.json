@@ -1,0 +1,7 @@
+{
+ "id": "gyroscope",
+ "name": "Gyroscope",
+ "about": "Four nested rings, each turning on its own axis inside the one around it, round a glassy glowing core. Move the pointer to sway the camera.",
+ "tags": ["gimbal", "rings", "metal", "glass", "nested groups"],
+ "source": {"kind": "ours", "ref": "Made here, 15 Dec 2026", "licence": "SquadHQ (ours)", "url": "https://threejs.org/docs/#api/en/objects/Group"}
+}

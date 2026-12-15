@@ -1,0 +1,17 @@
+{
+ "id": "lounge-chair",
+ "name": "Lounge chair",
+ "about": "A mid-century lounge chair in moulded timber and upholstery.",
+ "tags": [
+  "furniture",
+  "interior",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Mid Century Lounge Chair",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/mid_century_lounge_chair"
+ }
+}

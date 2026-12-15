@@ -1,0 +1,17 @@
+{
+ "id": "house-kit-exploded",
+ "name": "House kit, exploded",
+ "about": "A small house pulled apart in layers: slab, wall frames, trusses and roof sheets, breathing apart and back together.",
+ "tags": [
+  "exploded",
+  "framing",
+  "trusses",
+  "kit of parts"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: exploded kit of parts",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "normal-colours",
+ "name": "Normal material",
+ "about": "MeshNormalMaterial colours each point by the direction its surface faces (x to red, y to green, z to blue, in camera space). Handy for checking a mesh's normals; no lights needed.",
+ "tags": [
+  "normals",
+  "debug",
+  "rainbow",
+  "unlit"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshNormalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshNormalMaterial"
+ },
+ "float": true
+}

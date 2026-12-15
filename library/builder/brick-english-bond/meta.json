@@ -1,0 +1,17 @@
+{
+ "id": "brick-english-bond",
+ "name": "Brick wall, English bond",
+ "about": "A solid wall two leaves thick: stretcher courses alternate with header courses, with queen closers keeping the joints from lining up.",
+ "tags": [
+  "brick",
+  "masonry",
+  "bond",
+  "instanced"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: English bond with queen closers",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

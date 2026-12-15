@@ -1,0 +1,17 @@
+{
+ "id": "brick-stretcher-bond",
+ "name": "Brick wall, stretcher bond",
+ "about": "Every course offset by half a brick, with cut bricks at the ends, recessed mortar joints and a little kiln colour variation.",
+ "tags": [
+  "brick",
+  "masonry",
+  "bond",
+  "instanced"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: stretcher bond with InstancedMesh",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

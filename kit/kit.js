@@ -35,7 +35,15 @@ export function mount(host, build) {
   timer.connect(document);           // stops time while the tab is hidden, so there is no jump on return
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const api = { THREE, renderer, scene, camera, host, still, pointer: new THREE.Vector2(), onResize: [], onTheme: [], render: null };
-  const frame = build(api) || null;
+  // build may return frame(dt, t) or a Promise of it (a scene that loads assets first); draw nothing moving till it settles.
+  let frame = null;
+  const built = build(api);
+  if (built && typeof built.then === 'function') {
+    api.ready = built.then((f) => { frame = f || null; if (!running) draw(0); });
+  } else {
+    frame = built || null;
+    api.ready = api.ready || Promise.resolve();   // a design may set its own while it loads assets
+  }
   let running = false, visible = true;
 
   function draw(dt) {
@@ -53,6 +61,10 @@ export function mount(host, build) {
     api.onResize.forEach((fn) => fn(w, h));
     if (!running) draw(0);
   }
+
+  // Redraw once when something arrives late (an environment map, a model) while the loop is stopped,
+  // e.g. the single still frame under reduced motion.
+  api.redraw = () => { if (!running) draw(0); };
 
   new ResizeObserver(resize).observe(host);
   new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; if (visible) start(); else stopLoop(); }).observe(host);
@@ -74,10 +86,7 @@ export function mount(host, build) {
     dispose() {
       stopLoop();
       timer.dispose();
-      scene.traverse((o) => {
-        if (o.geometry) o.geometry.dispose();
-        [].concat(o.material || []).forEach((m) => m.dispose());
-      });
+      disposeObject(scene);   // geometry, materials and their textures
       renderer.dispose();
     },
   };

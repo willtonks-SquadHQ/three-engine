@@ -1,0 +1,18 @@
+{
+ "id": "clearcoat-paint",
+ "name": "Clearcoat car paint",
+ "about": "Painted spheres comparing car paint with and without a clearcoat layer.",
+ "tags": [
+  "clearcoat",
+  "paint",
+  "material test",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Clear Coat Car Paint",
+  "author": "Eric Chadwick",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ClearCoatCarPaint"
+ }
+}

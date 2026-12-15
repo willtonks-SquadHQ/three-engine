@@ -1,0 +1,18 @@
+{
+ "id": "dusk-city",
+ "name": "City at dusk",
+ "about": "A procedural city of towers, taller towards the middle, with every window drawn by a shader so the lights sit at real floor heights. Streetlights and car lights glow under a light bloom.",
+ "tags": [
+  "city",
+  "instanced",
+  "shader windows",
+  "bloom",
+  "dusk"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/materials/Material.onBeforeCompile"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "loft",
+ "name": "Loft",
+ "about": "LoftGeometry(sections, { closed, capStart, capEnd }) skins a surface through a stack of cross-sections that all have the same number of points. Here the sections go from a square to a circle while twisting, making a tower.",
+ "tags": [
+  "loft",
+  "sections",
+  "skin",
+  "tower"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "LoftGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/LoftGeometry.js"
+ }
+}

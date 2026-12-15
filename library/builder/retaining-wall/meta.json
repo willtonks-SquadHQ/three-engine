@@ -1,0 +1,17 @@
+{
+ "id": "retaining-wall",
+ "name": "Sleeper retaining wall",
+ "about": "Steel H posts in concrete footings with sleepers slid between the flanges, drainage gravel behind and the retained soil cut back to show the layers.",
+ "tags": [
+  "retaining",
+  "sleepers",
+  "landscape",
+  "steel"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: post and sleeper retaining wall",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

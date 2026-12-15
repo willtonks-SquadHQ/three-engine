@@ -1,0 +1,17 @@
+{
+ "id": "knot-ribbon",
+ "name": "Knotted ribbon",
+ "about": "A flat band swept along a (3,5) torus knot, twisting four times as it goes, with a three-colour gradient along its length.",
+ "tags": [
+  "knot",
+  "ribbon",
+  "curve",
+  "gradient"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/extras/core/Curve"
+ }
+}

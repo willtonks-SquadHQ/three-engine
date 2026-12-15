@@ -1,0 +1,18 @@
+{
+ "id": "site-setout",
+ "name": "Site set-out",
+ "about": "Profiles set back from each corner, string lines crossing at the building corners, corner pegs, and the diagonals strung to check it is square.",
+ "tags": [
+  "set out",
+  "site",
+  "strings",
+  "pegs"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: string line set-out with profiles",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ },
+ "zoom": 0.85
+}

@@ -1,0 +1,17 @@
+{
+ "id": "house-massing",
+ "name": "House massing from a plan",
+ "about": "An L-shaped plan in metres turned into walls with window and door holes, glazing, a slab and a flat roof. Change the plan list and the house follows.",
+ "tags": [
+  "massing",
+  "plan",
+  "extrude",
+  "holes"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: walls extruded from plan edges with Shape holes",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

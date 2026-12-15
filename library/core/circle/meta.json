@@ -1,0 +1,16 @@
+{
+ "id": "circle",
+ "name": "Circle",
+ "about": "CircleGeometry(radius, segments, thetaStart, thetaLength): a flat disc, or a pie slice when thetaLength is less than a full turn. Shown as a fan of slices standing up.",
+ "tags": [
+  "disc",
+  "pie",
+  "flat"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.CircleGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/CircleGeometry"
+ }
+}

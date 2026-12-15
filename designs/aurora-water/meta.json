@@ -1,0 +1,18 @@
+{
+ "id": "aurora-water",
+ "name": "Aurora over water",
+ "about": "Curtains of aurora, stars and a mountain ridge drawn by one sky shader, and a still lake that reads the same sky back through a rippled reflection.",
+ "tags": [
+  "aurora",
+  "shader",
+  "water",
+  "reflection",
+  "night"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/materials/ShaderMaterial"
+ }
+}

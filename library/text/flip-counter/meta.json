@@ -1,0 +1,17 @@
+{
+ "id": "flip-counter",
+ "name": "Flip counter",
+ "about": "A four-digit counter: ten digit geometries are made once (TextGeometry, Droid Sans Mono) and shared; each wheel tips forward to show the next number when it changes, like a mechanical counter.",
+ "tags": [
+  "3d text",
+  "counter",
+  "numbers",
+  "animated"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TextGeometry + FontLoader",
+  "licence": "MIT (three.js r187); font Apache 2.0 (The Android Open Source Project)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/TextGeometry.js"
+ }
+}

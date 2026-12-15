@@ -1,0 +1,18 @@
+{
+ "id": "nurbs-curve",
+ "name": "NURBS curve",
+ "about": "NURBSCurve(degree, knots, controlPoints) with weighted control points (the w of each Vector4): a heavier point pulls the curve closer. Control polygon dashed, weights shown by dot size.",
+ "tags": [
+  "nurbs",
+  "curve",
+  "weights",
+  "cad"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "NURBSCurve",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/curves/NURBSCurve.js"
+ },
+ "float": true
+}

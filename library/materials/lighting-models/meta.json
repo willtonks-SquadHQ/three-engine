@@ -1,0 +1,16 @@
+{
+ "id": "lighting-models",
+ "name": "Basic, Lambert, Phong, Standard, Physical",
+ "about": "The same shape in five materials, cheapest to dearest: Basic (no light), Lambert (soft diffuse, no highlight), Phong (a shininess highlight), Standard (physically based roughness and metalness) and Physical (adds clearcoat and more).",
+ "tags": [
+  "comparison",
+  "lighting",
+  "materials"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshStandardMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshStandardMaterial"
+ }
+}

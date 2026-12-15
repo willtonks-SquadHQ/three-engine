@@ -1,0 +1,18 @@
+{
+ "id": "tree-stump",
+ "name": "Tree stump",
+ "about": "A scanned tree stump with roots and bark.",
+ "tags": [
+  "nature",
+  "timber",
+  "scanned",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Tree Stump 01",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/tree_stump_01"
+ }
+}

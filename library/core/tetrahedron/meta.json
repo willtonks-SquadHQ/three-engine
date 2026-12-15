@@ -1,0 +1,16 @@
+{
+ "id": "tetrahedron",
+ "name": "Tetrahedron",
+ "about": "TetrahedronGeometry(radius, detail): four triangles, the simplest solid. Stacked into a Sierpinski pyramid of instances.",
+ "tags": [
+  "platonic",
+  "fractal",
+  "instancing"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.TetrahedronGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/TetrahedronGeometry"
+ }
+}

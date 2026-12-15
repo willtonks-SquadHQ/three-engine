@@ -1,0 +1,19 @@
+{
+ "id": "sky-construction-yard",
+ "name": "Construction yard sky",
+ "about": "An open construction yard under daylight sky. Lights four spheres: chrome, glossy paint, satin and rough clay.",
+ "tags": [
+  "hdri",
+  "environment",
+  "lighting",
+  "reflection"
+ ],
+ "zoom": 1.3,
+ "source": {
+  "kind": "texture",
+  "title": "Construction Yard",
+  "author": "Sergej Majboroda",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/construction_yard"
+ }
+}

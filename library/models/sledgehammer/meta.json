@@ -1,0 +1,19 @@
+{
+ "id": "sledgehammer",
+ "name": "Sledgehammer",
+ "about": "A heavy steel-headed sledgehammer on a timber handle.",
+ "tags": [
+  "tool",
+  "metal",
+  "timber",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Sledgehammer 01",
+  "author": "Dylan Guzman",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/sledgehammer_01"
+ },
+ "zoom": 1.05
+}

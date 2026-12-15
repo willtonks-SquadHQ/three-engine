@@ -1,0 +1,15 @@
+{
+ "id": "capsule",
+ "name": "Capsule",
+ "about": "CapsuleGeometry(radius, height, capSegments, radialSegments, heightSegments): a cylinder with a half-sphere on each end. height is the straight middle part only.",
+ "tags": [
+  "pill",
+  "rounded"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.CapsuleGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/CapsuleGeometry"
+ }
+}

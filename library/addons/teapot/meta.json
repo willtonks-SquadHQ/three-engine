@@ -1,0 +1,16 @@
+{
+ "id": "teapot",
+ "name": "Teapot",
+ "about": "TeapotGeometry(size, segments, bottom, lid, body, fitLid, blinn): the Utah teapot from Bézier patches, the classic test object of computer graphics since 1975.",
+ "tags": [
+  "utah teapot",
+  "bezier patches",
+  "classic"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TeapotGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/TeapotGeometry.js"
+ }
+}

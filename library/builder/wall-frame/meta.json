@@ -1,0 +1,17 @@
+{
+ "id": "wall-frame",
+ "name": "Timber wall frame",
+ "about": "A 3.6 m stud wall with a window: double top plate, studs at 450 centres, staggered noggings, jamb and jack studs, a hardwood lintel, sill trimmer and cripples. Typical sizes, a guide only.",
+ "tags": [
+  "framing",
+  "timber",
+  "studs",
+  "window"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: stud wall framing members (plates, studs, noggings, lintel)",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/BoxGeometry"
+ }
+}

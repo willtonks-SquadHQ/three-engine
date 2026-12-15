@@ -1,0 +1,18 @@
+{
+ "id": "shader-gradient",
+ "name": "Shader gradient",
+ "about": "A ShaderMaterial with its own vertex and fragment shaders: animated value noise blends two palette colours across the surface. The fragment shader ends with #include <colorspace_fragment> so the colours come out right.",
+ "tags": [
+  "shader",
+  "glsl",
+  "noise",
+  "animated"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.ShaderMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/ShaderMaterial"
+ },
+ "float": true
+}

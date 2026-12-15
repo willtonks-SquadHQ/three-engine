@@ -1,0 +1,19 @@
+{
+ "id": "tex-clay-roof-tiles",
+ "name": "Clay roof tiles texture",
+ "about": "Terracotta roof tiles laid in overlapping rows.",
+ "tags": [
+  "roof",
+  "terracotta",
+  "tile",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Clay Roof Tiles",
+  "author": "Amal Kumar",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/clay_roof_tiles"
+ }
+}

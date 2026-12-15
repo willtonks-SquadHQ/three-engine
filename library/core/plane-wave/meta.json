@@ -1,0 +1,17 @@
+{
+ "id": "plane-wave",
+ "name": "Plane (wave)",
+ "about": "PlaneGeometry(width, height, widthSegments, heightSegments). With enough segments a flat plane can be bent: here each vertex rises and falls with a wave every frame.",
+ "tags": [
+  "plane",
+  "wave",
+  "vertices",
+  "animated"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.PlaneGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/PlaneGeometry"
+ }
+}

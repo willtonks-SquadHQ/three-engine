@@ -1,0 +1,16 @@
+{
+ "id": "lathe-vases",
+ "name": "Lathe vases",
+ "about": "Three vases from three profiles: each is a SplineCurve through a handful of (radius, height) points, spun round by LatheGeometry.",
+ "tags": [
+  "lathe",
+  "pottery",
+  "profile"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.LatheGeometry + SplineCurve",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/LatheGeometry"
+ }
+}

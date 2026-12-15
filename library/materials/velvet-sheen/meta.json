@@ -1,0 +1,17 @@
+{
+ "id": "velvet-sheen",
+ "name": "Velvet (sheen)",
+ "about": "MeshPhysicalMaterial's sheen adds the soft glow cloth shows at grazing angles. sheenColor tints it and sheenRoughness spreads it. A cushion shape in deep velvet.",
+ "tags": [
+  "sheen",
+  "fabric",
+  "cloth",
+  "physical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshPhysicalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ }
+}

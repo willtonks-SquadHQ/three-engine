@@ -1,0 +1,19 @@
+{
+ "id": "wooden-ladder",
+ "name": "Wooden ladder",
+ "about": "A simple timber step ladder, tall and narrow.",
+ "tags": [
+  "timber",
+  "ladder",
+  "tool",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Wooden Ladder",
+  "author": "Miroslav Turura",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_ladder"
+ },
+ "zoom": 1.1
+}

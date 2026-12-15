@@ -1,0 +1,16 @@
+{
+ "id": "extrude",
+ "name": "Extrude",
+ "about": "ExtrudeGeometry(shape, { depth, bevelEnabled, bevelThickness, bevelSize, bevelSegments, steps }). A flat 2D Shape pushed into depth, with a rounded bevel round its edges. Holes in the shape stay holes.",
+ "tags": [
+  "shape",
+  "bevel",
+  "2d to 3d"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.ExtrudeGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "dodecahedron",
+ "name": "Dodecahedron",
+ "about": "DodecahedronGeometry(radius, detail): twelve pentagon faces. detail above 0 splits the faces and pushes the shape towards a sphere.",
+ "tags": [
+  "platonic",
+  "polyhedron",
+  "pentagon"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.DodecahedronGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/DodecahedronGeometry"
+ },
+ "float": true
+}

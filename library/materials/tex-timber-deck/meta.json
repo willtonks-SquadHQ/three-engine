@@ -1,0 +1,19 @@
+{
+ "id": "tex-timber-deck",
+ "name": "Timber decking texture",
+ "about": "Weathered timber deck boards with gaps between them.",
+ "tags": [
+  "timber",
+  "deck",
+  "outdoor",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Wood Floor Deck",
+  "author": "Dimitrios Savva",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wood_floor_deck"
+ }
+}

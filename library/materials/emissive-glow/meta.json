@@ -1,0 +1,17 @@
+{
+ "id": "emissive-glow",
+ "name": "Emissive glow (no bloom)",
+ "about": "A glow without post-processing: emissive materials ignore the lights, and an additive-blended sprite with a soft radial gradient (drawn on a canvas) fakes the halo. Cheaper than a bloom pass and works anywhere.",
+ "tags": [
+  "emissive",
+  "glow",
+  "sprite",
+  "additive"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshStandardMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshStandardMaterial"
+ }
+}

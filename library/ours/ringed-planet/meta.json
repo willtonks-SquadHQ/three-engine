@@ -1,0 +1,18 @@
+{
+ "id": "ringed-planet",
+ "name": "Ringed planet",
+ "about": "A faceted planet with oceans, land and snowy peaks, a tilted ring of a couple of thousand rocks, and a small moon on its own orbit.",
+ "tags": [
+  "planet",
+  "low poly",
+  "instanced",
+  "space"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/IcosahedronGeometry"
+ },
+ "zoom": 0.85
+}

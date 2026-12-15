@@ -1,0 +1,18 @@
+{
+ "id": "wooden-crate",
+ "name": "Wooden crate",
+ "about": "A battered slatted timber crate with colour, normal and roughness maps.",
+ "tags": [
+  "timber",
+  "storage",
+  "prop",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Wooden Crate 01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_crate_01"
+ }
+}

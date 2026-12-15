@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Screenshot every built page in gallery/pages/ for the index cards, and report console problems.
 
-    python3 -I 07-three-engine/tools/thumbs.py [--only=<id>[,<id>…]] [--missing] [--jobs=3]
+    python3 -I 07-three-engine/tools/thumbs.py [--only=<id>[,<id>…]] [--missing] [--jobs=3] [--reduced]
+
+--reduced opens every page with prefers-reduced-motion on and saves gallery/thumbs/reduced/<id>.jpg instead, to check
+that each page's single still frame looks finished.
 
 Each page opens at #thumb (the words and buttons hide) in headless Chrome drawing with the graphics card. The tool
 waits until the page sets data-ready (models and textures decoded), lets it settle, then saves
@@ -97,8 +100,8 @@ def problems_from(events):
     return out
 
 
-def shoot(page):
-    out = ROOT / "gallery" / "thumbs" / (page.stem + ".jpg")
+def shoot(page, reduced=False):
+    out = ROOT / "gallery" / "thumbs" / ("reduced" if reduced else "") / (page.stem + ".jpg")
     port = random.randint(20000, 45000)
     with tempfile.TemporaryDirectory() as tmp:
         proc = subprocess.Popen([CHROME, "--headless=new", "--use-angle=metal", "--enable-gpu", "--hide-scrollbars",
@@ -118,6 +121,8 @@ def shoot(page):
             ws.call("Runtime.enable")
             ws.call("Page.enable")
             ws.call("Emulation.setDeviceMetricsOverride", width=1000, height=700, deviceScaleFactor=1, mobile=False)
+            if reduced:
+                ws.call("Emulation.setEmulatedMedia", features=[{"name": "prefers-reduced-motion", "value": "reduce"}])
             ws.call("Page.navigate", url=page.as_uri() + "#thumb")
             ready, start = False, time.time()
             while time.time() - start < 45:
@@ -149,15 +154,15 @@ def shoot(page):
 def main(argv):
     if not Path(CHROME).exists():
         sys.exit("thumbs: Google Chrome is needed")
-    only, missing, jobs = None, "--missing" in argv, 3
+    only, missing, jobs, reduced = None, "--missing" in argv, 3, "--reduced" in argv
     for a in argv[1:]:
         if a.startswith("--only="):
             only = set(a.split("=", 1)[1].split(","))
         elif a.startswith("--jobs="):
             jobs = max(1, int(a.split("=", 1)[1]))
-        elif a != "--missing":
+        elif a not in ("--missing", "--reduced"):
             sys.exit("thumbs: unknown option " + a)
-    (ROOT / "gallery" / "thumbs").mkdir(parents=True, exist_ok=True)
+    (ROOT / "gallery" / "thumbs" / ("reduced" if reduced else "")).mkdir(parents=True, exist_ok=True)
     pages = sorted((ROOT / "gallery" / "pages").glob("*.html"))
     if only:
         pages = [p for p in pages if p.stem in only]
@@ -167,7 +172,7 @@ def main(argv):
         sys.exit("thumbs: no pages to shoot (run tools/build.py first)")
     bad = 0
     with ThreadPoolExecutor(max_workers=jobs) as pool:
-        for name, problems in pool.map(shoot, pages):
+        for name, problems in pool.map(lambda p: shoot(p, reduced), pages):
             print("%s %s" % ("ok  " if not problems else "FAIL", name))
             for p in problems:
                 print("       " + p)

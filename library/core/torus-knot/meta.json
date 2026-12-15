@@ -1,0 +1,8 @@
+{
+ "id": "torus-knot",
+ "name": "Torus knot",
+ "shelf": "core",
+ "about": "A tube that winds round a doughnut p times one way and q times the other. Here p = 2 and q = 3, the classic trefoil.",
+ "tags": ["knot", "loop", "tube", "glossy"],
+ "source": {"kind": "three-core", "ref": "THREE.TorusKnotGeometry", "licence": "MIT (three.js r187)", "url": "https://threejs.org/docs/#api/en/geometries/TorusKnotGeometry"}
+}

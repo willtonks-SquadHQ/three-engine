@@ -1,0 +1,17 @@
+{
+ "id": "plan-to-3d",
+ "name": "Plan to 3D",
+ "about": "A floor plan draws itself wall by wall with door swings and window lines, then the camera tips into perspective as the walls rise out of the plan.",
+ "tags": [
+  "builder",
+  "floor plan",
+  "timeline",
+  "camera move"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/cameras/PerspectiveCamera"
+ }
+}

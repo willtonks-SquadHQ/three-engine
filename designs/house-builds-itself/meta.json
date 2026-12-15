@@ -1,0 +1,17 @@
+{
+ "id": "house-builds-itself",
+ "name": "House that builds itself",
+ "about": "On a loop: the slab pours, studs rise round the walls, trusses drop in, battens slide across, roof sheets slide down, weatherboards go on row by row, then windows and door; it holds, sinks and starts again.",
+ "tags": [
+  "builder",
+  "construction",
+  "timeline",
+  "shadows"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/core/Object3D"
+ }
+}

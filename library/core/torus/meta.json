@@ -1,0 +1,17 @@
+{
+ "id": "torus",
+ "name": "Torus",
+ "about": "TorusGeometry(radius, tube, radialSegments, tubularSegments, arc): a ring doughnut. radius is the ring, tube the thickness, and arc less than a full turn leaves a gap.",
+ "tags": [
+  "doughnut",
+  "ring",
+  "arc"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.TorusGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/TorusGeometry"
+ },
+ "float": true
+}

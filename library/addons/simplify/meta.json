@@ -1,0 +1,16 @@
+{
+ "id": "simplify",
+ "name": "Simplify",
+ "about": "SimplifyModifier.modify(geometry, count) removes about count vertices while keeping the shape (r187 uses the meshoptimizer library inside). Left: the full mesh; right: about 90% of its vertices gone.",
+ "tags": [
+  "level of detail",
+  "decimate",
+  "optimise"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "SimplifyModifier",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/modifiers/SimplifyModifier.js"
+ }
+}

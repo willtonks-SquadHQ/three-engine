@@ -1,0 +1,16 @@
+{
+ "id": "icosahedron",
+ "name": "Icosahedron",
+ "about": "IcosahedronGeometry(radius, detail): twenty triangles. Each step of detail splits every triangle into four, so detail 0 to 3 goes from gem to golf ball to sphere.",
+ "tags": [
+  "platonic",
+  "geodesic",
+  "detail"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.IcosahedronGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/IcosahedronGeometry"
+ }
+}

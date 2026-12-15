@@ -1,0 +1,17 @@
+{
+ "id": "superformula",
+ "name": "Superformula",
+ "about": "Johan Gielis's superformula, a two-part polar equation that makes stars, flowers, shells and pebbles from six numbers, multiplied into a sphere through ParametricGeometry.",
+ "tags": [
+  "superformula",
+  "parametric",
+  "organic"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "ParametricGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/ParametricGeometry.js"
+ },
+ "float": true
+}

@@ -1,0 +1,17 @@
+{
+ "id": "truss-howe",
+ "name": "Howe truss",
+ "about": "Verticals at each panel point and diagonals sloping down to the middle: a 9 m span in six panels.",
+ "tags": [
+  "truss",
+  "roof",
+  "timber"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: Howe truss panel layout",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/BoxGeometry"
+ },
+ "zoom": 0.78
+}

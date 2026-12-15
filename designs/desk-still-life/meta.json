@@ -1,0 +1,18 @@
+{
+ "id": "desk-still-life",
+ "name": "Desk still life",
+ "about": "A calm corner of a desk at night: an angled lamp throws soft shadows across a mug, books, a pencil, a glass paperweight and a plant, with dust drifting in the light.",
+ "tags": [
+  "still life",
+  "shadows",
+  "spotlight",
+  "lathe",
+  "calm"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/lights/SpotLight"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "bevelled-word",
+ "name": "Bevelled word",
+ "about": "TextGeometry(text, { font, size, depth, curveSegments, bevelEnabled, bevelThickness, bevelSize, bevelSegments }) with a FontLoader font (Droid Serif Bold). A deep, smooth bevel catches the light like cast metal.",
+ "tags": [
+  "3d text",
+  "bevel",
+  "serif",
+  "metal"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "TextGeometry + FontLoader",
+  "licence": "MIT (three.js r187); font Apache 2.0 (The Android Open Source Project)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/TextGeometry.js"
+ },
+ "float": true
+}

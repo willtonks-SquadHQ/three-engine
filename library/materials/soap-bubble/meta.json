@@ -1,0 +1,18 @@
+{
+ "id": "soap-bubble",
+ "name": "Soap bubble (iridescence)",
+ "about": "MeshPhysicalMaterial's iridescence shifts colour with viewing angle like a thin film of soap or oil. iridescenceIOR and iridescenceThicknessMinimum and iridescenceThicknessMaximum (in nanometres; they replace the older iridescenceThicknessRange in r187) set the colours; transmission keeps the bubble clear.",
+ "tags": [
+  "iridescence",
+  "thin film",
+  "bubble",
+  "physical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshPhysicalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ },
+ "float": true
+}

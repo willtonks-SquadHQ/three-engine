@@ -1,0 +1,19 @@
+{
+ "id": "sky-park",
+ "name": "Autumn park sky",
+ "about": "An autumn park with trees and dappled light. Lights four spheres: chrome, glossy paint, satin and rough clay.",
+ "tags": [
+  "hdri",
+  "environment",
+  "lighting",
+  "reflection"
+ ],
+ "zoom": 1.3,
+ "source": {
+  "kind": "texture",
+  "title": "Autumn Park",
+  "author": "Sergej Majboroda",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/autumn_park"
+ }
+}

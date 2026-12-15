@@ -1,0 +1,19 @@
+{
+ "id": "tex-grass",
+ "name": "Leafy grass texture",
+ "about": "Short grass with leaf litter, for ground planes.",
+ "tags": [
+  "ground",
+  "grass",
+  "landscape",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Leafy Grass",
+  "author": "Charlotte Baglioni",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/leafy_grass"
+ }
+}

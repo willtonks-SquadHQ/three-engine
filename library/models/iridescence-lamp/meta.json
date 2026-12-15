@@ -1,0 +1,18 @@
+{
+ "id": "iridescence-lamp",
+ "name": "Iridescence lamp",
+ "about": "A lamp whose shade shimmers through colours like a soap bubble, using glTF's iridescence extension.",
+ "tags": [
+  "iridescence",
+  "light",
+  "furniture",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Iridescence Lamp",
+  "author": "Eric Chadwick",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescenceLamp"
+ }
+}

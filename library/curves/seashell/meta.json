@@ -1,0 +1,17 @@
+{
+ "id": "seashell",
+ "name": "Seashell",
+ "about": "The classic seashell surface: a tube whose radius grows exponentially as it winds three turns, written as a parametric function for ParametricGeometry, with growth bands in vertex colours.",
+ "tags": [
+  "shell",
+  "spiral",
+  "parametric",
+  "nature"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "ParametricGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/ParametricGeometry.js"
+ }
+}

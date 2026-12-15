@@ -1,0 +1,16 @@
+{
+ "id": "cylinder",
+ "name": "Cylinder",
+ "about": "CylinderGeometry(radiusTop, radiusBottom, height, radialSegments, heightSegments, openEnded, thetaStart, thetaLength). Different top and bottom radii make a tapered column; openEnded drops the caps.",
+ "tags": [
+  "column",
+  "tube",
+  "taper"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.CylinderGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/CylinderGeometry"
+ }
+}

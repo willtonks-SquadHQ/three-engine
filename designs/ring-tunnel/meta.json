@@ -1,0 +1,18 @@
+{
+ "id": "ring-tunnel",
+ "name": "Ring tunnel",
+ "about": "An endless winding tunnel of glowing segmented rings; rings behind the camera move to the far end, so a fixed set of instances never runs out.",
+ "tags": [
+  "tunnel",
+  "instanced",
+  "bloom",
+  "endless",
+  "fog"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

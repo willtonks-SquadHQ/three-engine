@@ -1,0 +1,18 @@
+{
+ "id": "swelling-knot",
+ "name": "Swelling knot",
+ "about": "A TubeGeometry round a torus knot, then each ring of vertices pushed in or out from the curve so the tube swells and thins along its length.",
+ "tags": [
+  "tube",
+  "knot",
+  "varying radius",
+  "vertex editing"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.TubeGeometry (edited)",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/TubeGeometry"
+ },
+ "float": true
+}

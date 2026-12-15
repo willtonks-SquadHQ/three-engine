@@ -1,0 +1,17 @@
+{
+ "id": "portal-shed",
+ "name": "Steel portal-frame shed",
+ "about": "Four portal frames of columns and rafters with haunch braces, purlins up the roof and girts down the walls, and sheets over the first bay so the structure shows.",
+ "tags": [
+  "steel",
+  "shed",
+  "portal frame",
+  "purlins"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: portal frame shed",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/ExtrudeGeometry"
+ }
+}

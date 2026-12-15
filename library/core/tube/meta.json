@@ -1,0 +1,17 @@
+{
+ "id": "tube",
+ "name": "Tube",
+ "about": "TubeGeometry(path, tubularSegments, radius, radialSegments, closed) sweeps a circle along any Curve. Here the path is a 3D Catmull-Rom curve through a few points, closed into a loop.",
+ "tags": [
+  "sweep",
+  "pipe",
+  "curve"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.TubeGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/TubeGeometry"
+ },
+ "float": true
+}

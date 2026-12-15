@@ -1,0 +1,17 @@
+{
+ "id": "glass-transmission",
+ "name": "Glass (transmission)",
+ "about": "MeshPhysicalMaterial with transmission: 1 lets light through and bends it by ior. thickness sets how far light travels inside (more bend), and attenuationColor / attenuationDistance tint thick glass. Left to right: thickness 0.2, 1 and 2.5 with a tint.",
+ "tags": [
+  "glass",
+  "transmission",
+  "refraction",
+  "physical"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshPhysicalMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial"
+ }
+}

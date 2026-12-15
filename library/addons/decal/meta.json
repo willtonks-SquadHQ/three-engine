@@ -1,0 +1,17 @@
+{
+ "id": "decal",
+ "name": "Decal",
+ "about": "DecalGeometry(mesh, position, orientation, size) cuts a patch out of a mesh's surface and lays a texture on it, so a sticker wraps round curves. Here three badges drawn on a canvas sit on a pebble.",
+ "tags": [
+  "sticker",
+  "decal",
+  "projection",
+  "canvas texture"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "DecalGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/DecalGeometry.js"
+ }
+}

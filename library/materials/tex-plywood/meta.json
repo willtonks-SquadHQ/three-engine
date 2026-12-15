@@ -1,0 +1,19 @@
+{
+ "id": "tex-plywood",
+ "name": "Plywood texture",
+ "about": "A sanded plywood sheet with visible grain and patches.",
+ "tags": [
+  "timber",
+  "sheet",
+  "ply",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Plywood",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/plywood"
+ }
+}

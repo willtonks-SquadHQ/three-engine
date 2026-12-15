@@ -1,0 +1,17 @@
+{
+ "id": "marching-cubes",
+ "name": "Marching cubes",
+ "about": "MarchingCubes(resolution, material) melts metaballs together into one smooth skin every frame: addBall(x, y, z, strength, subtract) in a 0 to 1 box, then update().",
+ "tags": [
+  "metaballs",
+  "blobs",
+  "isosurface",
+  "animated"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "MarchingCubes",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/objects/MarchingCubes.js"
+ }
+}

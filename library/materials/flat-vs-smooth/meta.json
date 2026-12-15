@@ -1,0 +1,17 @@
+{
+ "id": "flat-vs-smooth",
+ "name": "Flat and smooth shading",
+ "about": "The same low-poly shape twice: flatShading: true lights each triangle on its own (faceted), false blends normals across corners (smooth). A material setting, not a geometry change.",
+ "tags": [
+  "shading",
+  "normals",
+  "low poly",
+  "comparison"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.MeshStandardMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/materials/MeshStandardMaterial"
+ }
+}

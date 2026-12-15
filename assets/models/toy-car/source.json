@@ -1,0 +1,8 @@
+{
+ "title": "Toy Car",
+ "author": "Guido Odendahl, Eric Chadwick",
+ "licence": "CC0 1.0",
+ "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar",
+ "via": "raw .glb from the repo's Models/ToyCar/glTF-Binary folder, not changed. Credits from its metadata.json: Initial car model: Guido Odendahl (CC0-1.0, 2020); Extensions and scene composition: Eric Chadwick (CC0-1.0, 2020)",
+ "fetched": "2026-12-15"
+}

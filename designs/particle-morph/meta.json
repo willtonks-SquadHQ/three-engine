@@ -1,0 +1,18 @@
+{
+ "id": "particle-morph",
+ "name": "Particle morph",
+ "about": "Thirty thousand points that hold a sphere, swirl into a torus knot, then into a spiral galaxy. All the movement runs in the vertex shader.",
+ "tags": [
+  "particles",
+  "morph",
+  "points",
+  "shader",
+  "bloom"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/Points"
+ }
+}

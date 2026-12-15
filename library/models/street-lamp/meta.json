@@ -1,0 +1,19 @@
+{
+ "id": "street-lamp",
+ "name": "Street lamp",
+ "about": "A cast-metal street lamp post with a glass lantern head.",
+ "tags": [
+  "street",
+  "light",
+  "metal",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Street Lamp 01",
+  "author": "Josh Dean",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/street_lamp_01"
+ },
+ "zoom": 1.05
+}

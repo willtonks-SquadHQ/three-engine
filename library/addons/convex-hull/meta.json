@@ -1,0 +1,17 @@
+{
+ "id": "convex-hull",
+ "name": "Convex hull",
+ "about": "ConvexGeometry(points) wraps the tightest convex skin round a cloud of points, as if shrink-wrapping them. The points it was made from show as dots.",
+ "tags": [
+  "hull",
+  "points",
+  "wrap"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "ConvexGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/ConvexGeometry.js"
+ },
+ "float": true
+}

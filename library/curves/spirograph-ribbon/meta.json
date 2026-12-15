@@ -1,0 +1,18 @@
+{
+ "id": "spirograph-ribbon",
+ "name": "Spirograph ribbon",
+ "about": "A hypotrochoid (the spirograph curve) as a custom Curve, laid as a flat ribbon by building the vertices by hand from the curve's Frenet frames.",
+ "tags": [
+  "spirograph",
+  "ribbon",
+  "custom geometry",
+  "frenet frames"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Custom Curve + hand-built ribbon",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/extras/core/Curve"
+ },
+ "float": true
+}

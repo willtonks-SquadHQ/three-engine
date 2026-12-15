@@ -1,0 +1,18 @@
+{
+ "id": "road-barrier",
+ "name": "Concrete road barrier",
+ "about": "A precast concrete jersey barrier, used to close lanes and protect work zones.",
+ "tags": [
+  "concrete",
+  "site",
+  "barrier",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Concrete Road Barrier",
+  "author": "Amal Kumar",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/concrete_road_barrier"
+ }
+}

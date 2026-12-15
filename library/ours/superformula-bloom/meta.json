@@ -1,0 +1,16 @@
+{
+ "id": "superformula-bloom",
+ "name": "Superformula bloom",
+ "about": "Gielis' superformula run in two directions: a surface that drifts between a seven-pointed star and a soft pillow, coloured by how far it reaches.",
+ "tags": [
+  "parametric",
+  "morph",
+  "vertex colours"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/core/BufferGeometry"
+ }
+}

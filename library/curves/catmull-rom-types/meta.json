@@ -1,0 +1,16 @@
+{
+ "id": "catmull-rom-types",
+ "name": "Catmull-Rom types",
+ "about": "CatmullRomCurve3(points, closed, curveType, tension) passes through every point. The curve type changes how it bends between them: 'catmullrom' can overshoot, 'centripetal' never loops, 'chordal' is the loosest.",
+ "tags": [
+  "spline",
+  "interpolation",
+  "control points"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.CatmullRomCurve3",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/extras/curves/CatmullRomCurve3"
+ }
+}

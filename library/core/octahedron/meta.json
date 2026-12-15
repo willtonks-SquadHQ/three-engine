@@ -1,0 +1,16 @@
+{
+ "id": "octahedron",
+ "name": "Octahedron",
+ "about": "OctahedronGeometry(radius, detail): eight triangles, two square pyramids base to base. Shown as a small cluster of crystals.",
+ "tags": [
+  "platonic",
+  "crystal",
+  "diamond"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.OctahedronGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/OctahedronGeometry"
+ }
+}

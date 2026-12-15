@@ -1,0 +1,18 @@
+{
+ "id": "cement-bag",
+ "name": "Cement bag",
+ "about": "A slumped paper bag of cement, the kind found on every slab pour.",
+ "tags": [
+  "building",
+  "bag",
+  "site",
+  "pbr"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Cement Bag",
+  "author": "PierreB3D",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/cement_bag"
+ }
+}

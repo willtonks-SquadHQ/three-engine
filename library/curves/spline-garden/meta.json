@@ -1,0 +1,17 @@
+{
+ "id": "spline-garden",
+ "name": "Spline garden",
+ "about": "Forty stems, each a CatmullRom curve that rises and bends, swept by TubeGeometry and tipped with a bud. Seeded randomness keeps it the same every time.",
+ "tags": [
+  "tubes",
+  "plants",
+  "generative",
+  "seeded random"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "CatmullRomCurve3 + TubeGeometry",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/TubeGeometry"
+ }
+}

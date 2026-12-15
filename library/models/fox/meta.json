@@ -1,0 +1,18 @@
+{
+ "id": "fox",
+ "name": "Fox",
+ "about": "A low-poly fox with a skeleton and three animations (survey, walk, run); the first plays here.",
+ "tags": [
+  "animation",
+  "skinning",
+  "animal",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Fox",
+  "author": "PixelMannen, tomkranis, @AsoboStudio and @scurest",
+  "licence": "CC BY 4.0 + CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox"
+ }
+}

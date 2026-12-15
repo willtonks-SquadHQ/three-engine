@@ -1,0 +1,17 @@
+{
+ "id": "deck-framing",
+ "name": "Deck framing",
+ "about": "Concrete pads, stumps, doubled bearers, joists at 450 centres, and hardwood boards laid over part of the deck so the frame shows.",
+ "tags": [
+  "deck",
+  "timber",
+  "framing",
+  "stumps"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: deck framing layout",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/objects/InstancedMesh"
+ }
+}

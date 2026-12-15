@@ -1,0 +1,16 @@
+{
+ "id": "box",
+ "name": "Box",
+ "about": "BoxGeometry(width, height, depth, widthSegments, heightSegments, depthSegments). Six faces, each its own material group: here every face gets a different shade of the palette.",
+ "tags": [
+  "cube",
+  "faces",
+  "groups"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.BoxGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/BoxGeometry"
+ }
+}

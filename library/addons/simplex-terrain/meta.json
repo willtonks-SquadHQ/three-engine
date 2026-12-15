@@ -1,0 +1,17 @@
+{
+ "id": "simplex-terrain",
+ "name": "Simplex terrain",
+ "about": "SimplexNoise from three.js's maths add-ons, layered at three scales (octaves) to lift a plane into hills, then coloured by height with vertex colours.",
+ "tags": [
+  "noise",
+  "terrain",
+  "vertex colours",
+  "landscape"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "SimplexNoise",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/math/SimplexNoise.js"
+ }
+}

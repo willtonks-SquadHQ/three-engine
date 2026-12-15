@@ -1,0 +1,16 @@
+{
+ "id": "box-lines",
+ "name": "Box lines",
+ "about": "BoxLineGeometry(width, height, depth, widthSegments, heightSegments, depthSegments) draws a box as grid lines on its faces: the quick way to show a room or a bounding space.",
+ "tags": [
+  "grid",
+  "room",
+  "lines"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "BoxLineGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/geometries/BoxLineGeometry.js"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "lathe",
+ "name": "Lathe",
+ "about": "LatheGeometry(points, segments, phiStart, phiLength) spins a 2D profile (Vector2 points, x = radius, y = height) round the y axis, like a potter's wheel. A part turn (phiLength) shows the profile in section.",
+ "tags": [
+  "profile",
+  "turned",
+  "vessel"
+ ],
+ "source": {
+  "kind": "three-core",
+  "ref": "THREE.LatheGeometry",
+  "licence": "MIT (three.js r187)",
+  "url": "https://threejs.org/docs/#api/en/geometries/LatheGeometry"
+ }
+}

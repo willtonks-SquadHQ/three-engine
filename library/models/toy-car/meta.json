@@ -1,0 +1,18 @@
+{
+ "id": "toy-car",
+ "name": "Toy car",
+ "about": "A toy car on a cloth showing three glTF extensions at once: clearcoat paint, transmission glass and sheen fabric.",
+ "tags": [
+  "clearcoat",
+  "transmission",
+  "sheen",
+  "khronos"
+ ],
+ "source": {
+  "kind": "model",
+  "title": "Toy Car",
+  "author": "Guido Odendahl, Eric Chadwick",
+  "licence": "CC0 1.0",
+  "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar"
+ }
+}

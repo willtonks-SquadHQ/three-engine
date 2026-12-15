@@ -1,0 +1,18 @@
+{
+ "id": "terrain-contours",
+ "name": "Terrain contours",
+ "about": "A landscape made on the graphics card from layered noise, scrolling under the camera like a night flight over a topographic map: shaded hills, lakes and amber contour lines.",
+ "tags": [
+  "terrain",
+  "shader",
+  "contours",
+  "noise",
+  "flyover"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/materials/ShaderMaterial"
+ }
+}

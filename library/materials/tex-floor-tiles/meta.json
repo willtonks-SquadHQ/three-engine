@@ -1,0 +1,19 @@
+{
+ "id": "tex-floor-tiles",
+ "name": "Floor tiles texture",
+ "about": "Square ceramic floor tiles with grout lines.",
+ "tags": [
+  "tile",
+  "floor",
+  "ceramic",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Floor Tiles 06",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/floor_tiles_06"
+ }
+}

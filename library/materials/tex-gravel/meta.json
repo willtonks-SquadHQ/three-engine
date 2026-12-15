@@ -1,0 +1,19 @@
+{
+ "id": "tex-gravel",
+ "name": "Gravel texture",
+ "about": "Loose mixed gravel with depth from the normal map.",
+ "tags": [
+  "ground",
+  "gravel",
+  "landscape",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Gravel",
+  "author": "Dimitrios Savva",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/gravel"
+ }
+}

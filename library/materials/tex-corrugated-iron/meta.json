@@ -1,0 +1,19 @@
+{
+ "id": "tex-corrugated-iron",
+ "name": "Corrugated iron texture",
+ "about": "Corrugated galvanised steel sheet, the classic rural roof and wall cladding.",
+ "tags": [
+  "metal",
+  "roof",
+  "cladding",
+  "texture",
+  "pbr"
+ ],
+ "source": {
+  "kind": "texture",
+  "title": "Corrugated Iron",
+  "author": "Jenelle van Heerden, Dimitrios Savva",
+  "licence": "CC0 1.0",
+  "url": "https://polyhaven.com/a/corrugated_iron"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "roof-gable",
+ "name": "Gable roof",
+ "about": "Two roof planes meeting at a ridge, with triangular gable ends, eaves and gable overhangs, fascia and ridge capping.",
+ "tags": [
+  "roof",
+  "form",
+  "gable",
+  "massing"
+ ],
+ "source": {
+  "kind": "ours",
+  "ref": "Made here, 15 Dec 2026: gable roof form",
+  "licence": "SquadHQ (ours)",
+  "url": "https://threejs.org/docs/#api/en/geometries/BoxGeometry"
+ }
+}

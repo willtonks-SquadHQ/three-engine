@@ -1,0 +1,18 @@
+{
+ "id": "fat-lines",
+ "name": "Fat lines",
+ "about": "Line2, LineGeometry and LineMaterial draw lines thicker than one pixel (normal WebGL lines are always 1 px). linewidth is in pixels; vertex colours fade along the line. Shown as a 3D Lissajous figure.",
+ "tags": [
+  "lines",
+  "thick",
+  "lissajous",
+  "vertex colours"
+ ],
+ "source": {
+  "kind": "three-addon",
+  "ref": "Line2 + LineGeometry + LineMaterial",
+  "licence": "MIT (three.js r187)",
+  "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/lines/Line2.js"
+ },
+ "float": true
+}
